@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:31:11+00:00",
+  "generated_at": "2026-12-18T22:33:00+00:00",
   "item_count": 180,
   "feeds": [
     {
@@ -35,11 +35,6 @@
   ],
   "errors": [
     {
-      "name": "採用・インターン Google News",
-      "url": "https://news.google.com/rss/search?q=%28%E4%B8%89%E8%8F%B1%E9%87%8D%E5%B7%A5+OR+%E5%B7%9D%E5%B4%8E%E9%87%8D%E5%B7%A5+OR+IHI+OR+%E4%B8%89%E8%8F%B1%E9%9B%BB%E6%A9%9F+OR+NEC+OR+INPEX+OR+JERA+OR+%E6%97%A5%E6%8F%AE+OR+%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%96%E5%B7%A5%29+%28%E6%8E%A1%E7%94%A8+OR+%E6%96%B0%E5%8D%92+OR+%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3+OR+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2%29&hl=ja&gl=JP&ceid=JP:ja",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
       "name": "防衛省 新着情報",
       "url": "https://www.mod.go.jp/j/press/rss/news.xml",
       "error": "HTTPError: HTTP Error 404: Not Found"
@@ -61,7 +56,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-18T13:40:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "607d0ef9cd8b5120",
@@ -73,7 +68,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-18T11:22:02+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "5a5e4ddfa04a3e34",
@@ -85,7 +80,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-18T03:34:03+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "7500b7cadb7ba51a",
@@ -97,7 +92,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-18T02:45:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "67a4ccfd89f71236",
@@ -109,19 +104,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-18T02:17:07+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "d0fd5fb501aac045",
-      "title": "日揮グローバル、パプアLNGプロジェクトのEPC役務を受注 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BeFJaeTd4aXlIMWJOSXlsbVZXUmVQRnhENHdiZ1ZEWnFlejQ1a2xzQjVqTVo4T1ZMNVJ3ZS1KcWhIZXFMTXpv?oc=5",
-      "summary": "日揮グローバル、パプアLNGプロジェクトのEPC役務を受注 Dellows News",
-      "source": "Dellows News",
-      "feed_name": "IR・決算・受注 Google News",
-      "category": "ir",
-      "importance": "high",
-      "published_at": "2026-12-18T01:10:05+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "3e345a44105509a9",
@@ -133,7 +116,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-17T20:59:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "2fe26faad223c121",
@@ -145,7 +128,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-17T13:00:04+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "2ad33c29c35025b0",
@@ -157,7 +140,7 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-17T10:50:15+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "a2845e1d8116de71",
@@ -169,7 +152,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-17T10:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "eab69cb5604f4ff2",
@@ -181,7 +164,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-17T07:15:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "df296a08706f6724",
@@ -193,7 +176,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-17T06:55:14+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "0435d87f62a6bbf4",
@@ -205,7 +188,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-17T06:55:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "fb74a242e80bd022",
@@ -213,11 +196,11 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqanF2dXJEV1AtWnhaUWdqRjZlb2lRQjU1Z2VQaFN3UndqTVYySFd2RmRNR3dBcW11LUV4SW0xT1BzUm1BYnd5S3Z2aw?oc=5",
       "summary": "受注業者に金型など無償で保管させる 三菱重工に公取が勧告 TVer",
       "source": "TVer",
-      "feed_name": "重工・防衛 Google News",
-      "category": "press",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
       "importance": "high",
       "published_at": "2026-12-17T06:24:55+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "aac2d1231fbe2244",
@@ -229,7 +212,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-17T04:30:02+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "58d0ab65ab08966b",
@@ -241,7 +224,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-17T04:14:31+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "50b74b8e8b647cb8",
@@ -253,7 +236,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-17T03:12:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "5bec68712f3725fb",
@@ -265,7 +248,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-17T02:32:28+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "88dc709a9ed2c4b4",
@@ -277,19 +260,7 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-17T01:40:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "6b114ae717672083",
-      "title": "IHI、品質認証一時停止で複数拠点の製造・出荷に影響 - エコノミックニュース",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBSZ0JYbmRGSTBQUHhsYXI0NC1hUFVUbkpRYVloV2pFRUItNVlDWnNkZXFLVWlST19Pbjl0M1lIV01lZw?oc=5",
-      "summary": "IHI、品質認証一時停止で複数拠点の製造・出荷に影響 エコノミックニュース",
-      "source": "エコノミックニュース",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-12-17T00:38:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "ff6dad581fabe8a6",
@@ -301,7 +272,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T22:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "0f60bf1210df5025",
@@ -313,7 +284,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T20:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "ccd1b512eb9c766e",
@@ -325,7 +296,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T19:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "0a6df754bbf1437e",
@@ -337,7 +308,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T11:41:55+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "9d2d8fe1fa310ade",
@@ -349,7 +320,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T11:22:03+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "ddab5edc9010ae5f",
@@ -361,7 +332,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T11:06:42+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "6957cddbbd759414",
@@ -373,19 +344,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-16T08:37:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "4407366720f9156d",
-      "title": "受注業者に金型など無償で保管させる 三菱重工に公取が勧告 (2026年12月16日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aMkRWREUyVUFYMzFKRGVqeTJZNEhJN3RWTGlsU1habjI1SjZHLVRlX3FrNlRhUXk2NjhRWVJqSjZKX2RsRTRuS0NIaHJYdTE2Zm0xSlR0WlJCc3RscWc?oc=5",
-      "summary": "受注業者に金型など無償で保管させる 三菱重工に公取が勧告 (2026年12月16日掲載) ライブドアニュース",
-      "source": "ライブドアニュース",
-      "feed_name": "重工・防衛 Google News",
-      "category": "press",
-      "importance": "high",
-      "published_at": "2026-12-16T08:37:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "79f4577c9be74e41",
@@ -397,7 +356,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "68a30193e24b0ad6",
@@ -409,7 +368,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T07:16:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "0326ced7cd207192",
@@ -421,7 +380,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T06:58:23+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "f4ee7104cb3ca045",
@@ -433,7 +392,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T05:52:13+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "c9a05aefc5ce9770",
@@ -445,7 +404,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-16T04:17:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "9f98446777f69bf7",
@@ -457,7 +416,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T02:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "e7ce5acb6dbf8370",
@@ -469,7 +428,7 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-16T01:06:28+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "7928b04b03ac7880",
@@ -481,7 +440,7 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-16T01:00:47+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "6615f92d1f732296",
@@ -493,7 +452,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-16T01:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "c660ff086ff52591",
@@ -505,7 +464,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-16T00:43:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "8dd04c2af44a9b20",
@@ -517,19 +476,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-15T21:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "948a923986f5d8df",
-      "title": "ソーナー×AIで藻場面積計測 防衛技術活用、NECが実証 - 日刊工業新聞",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CWE5ORWJIMExBQkcxVTVzZVhVTEs0VlY5eEl2TXpXb3prZGktR2p6RENVUlo2M0ozTFlvdXJJaXQ2dks0SkU3WXZBTzl1YzdSQzNWZHpESkI?oc=5",
-      "summary": "ソーナー×AIで藻場面積計測 防衛技術活用、NECが実証 日刊工業新聞",
-      "source": "日刊工業新聞",
-      "feed_name": "重工・防衛 Google News",
-      "category": "press",
-      "importance": "high",
-      "published_at": "2026-12-15T20:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "1bf2493f2c23bbcf",
@@ -541,7 +488,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-15T10:06:16+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "15a65385de71b6bc",
@@ -553,7 +500,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:40:30+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "e76d286c6edd7ec5",
@@ -565,7 +512,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "886f56e80c5587c9",
@@ -577,7 +524,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T02:37:40+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "70689a29dc704505",
@@ -589,7 +536,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T01:19:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "288b36cfab9bbb21",
@@ -601,7 +548,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T00:00:32+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "61fb18cf47deb5d4",
@@ -613,7 +560,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-14T23:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "779a08d3fbfa49fd",
@@ -625,7 +572,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-14T22:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "36bca609dd4fb9a5",
@@ -637,7 +584,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-14T20:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "5f3bc7f99ed0a54a",
@@ -649,7 +596,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T20:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "70affc9e90ff1090",
@@ -661,7 +608,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-14T19:10:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "6c9a85d0a07478b7",
@@ -673,7 +620,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T17:23:03+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "a0971a241d9439b4",
@@ -685,7 +632,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T02:15:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "3fbbc4677e105ddc",
@@ -697,7 +644,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T02:03:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "0219b9b48c4a43c0",
@@ -709,7 +656,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T00:49:14+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "62a2a0de73623d94",
@@ -721,7 +668,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T00:49:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "5acc8167a9a727ee",
@@ -733,7 +680,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-13T23:50:55+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "15a0d106a8fd2078",
@@ -745,7 +692,19 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-13T02:10:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
+    },
+    {
+      "id": "ad6353538fbe9b5d",
+      "title": "三菱電機が採用、3Dプリント技術で進化する宇宙ロケット - アイディーアーツ株式会社",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IWXVuZnRLWmpUVnlTVzZPeE9vOVc3SGV0bnpOYWNILXlab0pvM3FYRDN6Y184X1VUTW1GRklwVU93eHJiMHJVRS1weEFmMjRNaHdEMnVkbk9LSE1NS3RXZWtjeXdUdGlrNVlXSDNJSQ?oc=5",
+      "summary": "三菱電機が採用、3Dプリント技術で進化する宇宙ロケット アイディーアーツ株式会社",
+      "source": "アイディーアーツ株式会社",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-12-11T10:48:34+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "1c1fb68f5e8b09bc",
@@ -757,7 +716,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-11T07:24:11+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "c20e5a582b770ad1",
@@ -769,7 +728,19 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-10T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
+    },
+    {
+      "id": "82190547cc589b8b",
+      "title": "防衛費圧縮でも三菱重工の｢稼ぐ力｣は7000億円､CFOが語る根拠 - 四季報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02MTNEdGVyWGh1UTkzTW1CR29rZ1hCeGFURGRnWWlFRHNuRlJVSEZuTUdSUXV1QVU0X2Rza1l5c2kyUHlIREo3X1BCODZRN3ZNbUc0NTExUQ?oc=5",
+      "summary": "防衛費圧縮でも三菱重工の｢稼ぐ力｣は7000億円､CFOが語る根拠 四季報オンライン",
+      "source": "四季報オンライン",
+      "feed_name": "重工・防衛 Google News",
+      "category": "news",
+      "importance": "high",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "6afb3b829998e517",
@@ -781,7 +752,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "1e27e120a1b6934f",
@@ -793,7 +764,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "ce5e1b917fdbacdc",
@@ -805,7 +776,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "a06e00f09ec81e48",
@@ -817,7 +788,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "2294cde26e9b6874",
@@ -829,7 +800,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "fa5d5423eefb0181",
@@ -841,7 +812,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "83658299bae75542",
@@ -853,7 +824,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-09T07:47:09+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "dc418170412b12a2",
@@ -865,7 +836,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-09T06:20:57+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "3779ecb0ed42eaa4",
@@ -877,7 +848,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-09T00:05:06+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "3c301819d006758f",
@@ -889,31 +860,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-08T23:55:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "82190547cc589b8b",
-      "title": "防衛費圧縮でも三菱重工の｢稼ぐ力｣は7000億円､CFOが語る根拠 - 四季報オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02MTNEdGVyWGh1UTkzTW1CR29rZ1hCeGFURGRnWWlFRHNuRlJVSEZuTUdSUXV1QVU0X2Rza1l5c2kyUHlIREo3X1BCODZRN3ZNbUc0NTExUQ?oc=5",
-      "summary": "防衛費圧縮でも三菱重工の｢稼ぐ力｣は7000億円､CFOが語る根拠 四季報オンライン",
-      "source": "四季報オンライン",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-12-08T23:13:05+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "d1fae0eff71f5f37",
-      "title": "【防衛銘柄の命運を握る防衛予算の攻防】三菱重工、川崎重工、IHIの今後の株価を左右するポイント 今後の日本株市場の明暗を占うカギを億り人が解説 (マネーポストWEB) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGlsYVY4Y0FPdEl2MWhtaUxtWm1GZXh1NWhsVjUtTkE2dUFlekU3VmFTd2FNcUVVWkUxWlRHODB3OThwSzlTWVNxcnZDS0d6OHVLZ2NGS09SdmdmbTdyN3AwOVRWTTBXcDFGTkpSZVdnaEZQNHdaaGJxa25LdklzRWFjMVgtZ1VvZWlQMlhR?oc=5",
-      "summary": "【防衛銘柄の命運を握る防衛予算の攻防】三菱重工、川崎重工、IHIの今後の株価を左右するポイント 今後の日本株市場の明暗を占うカギを億り人が解説 (マネーポストWEB) Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "feed_name": "重工・防衛 Google News",
-      "category": "stocks",
-      "importance": "high",
-      "published_at": "2026-12-08T22:15:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "c4e2dc8865bfd68f",
@@ -925,7 +872,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-08T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "68c3d303ffeed2de",
@@ -937,7 +884,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-08T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "ce5ac13e0a50fa7c",
@@ -949,7 +896,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-08T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "a8ec5332c641c3fc",
@@ -961,7 +908,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "8a9cd20bccfa8d8e",
@@ -973,19 +920,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "72ee9ba2132f14cd",
-      "title": "NEC、電力ISACに加入--電力分野におけるサイバーセキュリティの情報連携強化へ - ZDNET Japan",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42dzlaOVRwUDU3Vm5WT3l1bVU3YnhiMm9UOVl4d3Y2cFFoaXJRV0dDZmRnaFNUaFprX0IxbWVVYUtxd3hUYnFEakZyOVNFT0Z3SE9n?oc=5",
-      "summary": "NEC、電力ISACに加入--電力分野におけるサイバーセキュリティの情報連携強化へ ZDNET Japan",
-      "source": "ZDNET Japan",
-      "feed_name": "重工・防衛 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "07617f7d2ad7a651",
@@ -997,19 +932,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "8e53ce22ac11ee57",
-      "title": "NECがAI・セキュリティの最新技術を披露 トークンコスト最適化から量子暗号通信まで - ビジネスネットワーク",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XTTBhOU1ZV2ZIRF95N0RmUmJzX1dnOW45c2ZDb2E0RnQtWFlnTTdfVGY2TmdhVHdIc3lnZ0d3Q2ZoMVBkY0o5N2lSb0ZtTWp4b2Fz?oc=5",
-      "summary": "NECがAI・セキュリティの最新技術を披露 トークンコスト最適化から量子暗号通信まで ビジネスネットワーク",
-      "source": "ビジネスネットワーク",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-12-07T07:49:51+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "30804358d3ce212d",
@@ -1021,7 +944,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-06T19:03:27+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "bfb016007a95a145",
@@ -1033,7 +956,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-05T20:04:01+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "32dceb8845c9bbc5",
@@ -1045,7 +968,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-04T09:34:06+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "f4db4834317fc6ec",
@@ -1057,7 +980,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "63815757c64a1cd9",
@@ -1069,7 +992,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
+    },
+    {
+      "id": "d747101ffad12173",
+      "title": "【先進4社事例】社員一人ひとりのキャリア自律を実現するには？ 中外製薬・三菱電機らの“やらされ感”を払拭する仕組み - HRプロ",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aWmk3a1Z6SE9sVnZZM1M5N2ZLb0R2YmY2NWk3UklWUTBFSEktWGRZLWR5bVJCSHhWSF9XUzREOXBmOFQzYldTNVhyYVdUYmlQc2tiSGx1RVlwMEU3cmgyRg?oc=5",
+      "summary": "【先進4社事例】社員一人ひとりのキャリア自律を実現するには？ 中外製薬・三菱電機らの“やらされ感”を払拭する仕組み HRプロ",
+      "source": "HRプロ",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "9a5609455c7bb745",
@@ -1081,7 +1016,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-04T06:27:37+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "74337676efc04856",
@@ -1093,7 +1028,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-04T05:30:03+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "189cd40df73bba97",
@@ -1105,7 +1040,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "89dab66483872cb9",
@@ -1117,7 +1052,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "5a416ccc82f2eed9",
@@ -1125,11 +1060,11 @@
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOThJMjFJaktqbzRwNmY3MURmVmQ2STllSklKYmRLX0xyOENOZFdranBmT3JHajVNRXpSSVlwN3NJMlVtamw2dzlZb3BLelRkRVJXVG5JR1I2Y1RFNlZpaGZNZjQ4c294RVBfT3E5MWdyQVBfZWc0R0Nfb2owVkpTSmhEQ01ySk0?oc=5",
       "summary": "IHI－UBSが投資評価を引き上げ 「防衛以外」の業績拡大余地が大きい〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
       "source": "Yahoo!ファイナンス",
-      "feed_name": "重工・防衛 Google News",
+      "feed_name": "IR・決算・受注 Google News",
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "fe50a69634261acf",
@@ -1141,31 +1076,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "6e1927e71f2e2f5a",
-      "title": "菱重工やＩＨＩなど防衛関連が高い、政府が防衛装備品の輸出で初の数値目標、２０３５年メドに１兆円(ウエルスアドバイザー) - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOODc2dXZkU01IWnhwaUZCLXFZNzNZUV93UC1TT0x0QVlBbmpGM2JaUl92YnZOV3dkek9GUFRYcEZMd2VTY3RSdmRoNzhmZjFsMVo2V1V1RGtUaG9Kb2ZldTc4WEhuZ2REYUkyVFAxblYyd2xVeUxiVXRSRTUzb1hnNHg4dmttNGM?oc=5",
-      "summary": "菱重工やＩＨＩなど防衛関連が高い、政府が防衛装備品の輸出で初の数値目標、２０３５年メドに１兆円(ウエルスアドバイザー) Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "feed_name": "重工・防衛 Google News",
-      "category": "intl",
-      "importance": "high",
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "e85e85a0a35caa61",
-      "title": "川崎重工が次期練習機候補を“チラ見せ”!? 資料に描かれたアメリカ製練習機の正体とは - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8taWd2Wk9pYzBHVmlrSzJXS3YyUEJMTjlCY1pDd3c1anB0Ym1sSUtKcXhRb3lSaWUyejFMV0thQzhnWWNacHlDX2JCZTZVWjJMQmdRVi1hNjlsU1BiM2VIR1g5QTNENVBmdG5qUTVGX3R1NGdkVG55VFFpZGNrUVU?oc=5",
-      "summary": "川崎重工が次期練習機候補を“チラ見せ”!? 資料に描かれたアメリカ製練習機の正体とは Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "b0435efaa143adc9",
@@ -1177,7 +1088,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "e360bfdfbffa06b9",
@@ -1189,7 +1100,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "606735d025cc33cf",
@@ -1201,7 +1112,19 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
+    },
+    {
+      "id": "28705ab3157f87c8",
+      "title": "NECがアナクアの知財管理ソリューションを採用〔GNW〕(時事通信) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUHpVMjVXODlidWlsTTZDOENXYmJieF9oOFN3Ty1WOXpCeVF0ZVZReW1FdWc2dDJyNTBjRWt1THdQWS04aFNFNUt2RmRBdHhqVTV3dC1NSno5RFhOZkpBLWxIRFd6bmlkdy1ER1ZYN2VXTjZRWGtpUW5waGgtY190WGVrd0NXMlk?oc=5",
+      "summary": "NECがアナクアの知財管理ソリューションを採用〔GNW〕(時事通信) Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "2e6b9d5bd58cc281",
@@ -1213,7 +1136,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-01T20:00:14+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "c9050d5bcec5294e",
@@ -1225,7 +1148,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-01T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
+    },
+    {
+      "id": "44aff904d0340cb9",
+      "title": "NTT・1FINITY・NEC、光ネットワークコントローラ技術を用いて通信キャリアへの導入を見据えた実証実験を実施 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3dDVPZVhTbUhHTFl1S3NvM0pzdWZiWnE0bF9CSmRKcUFoUEtuVFIxVzM5U29MbEN2bEwzekZGTks1N3JRd2ZFZm5hdFE2NXp2SmUzYWwyUzJfdlNDXzNZdXhMUkhXSUVRNlR1eg?oc=5",
+      "summary": "NTT・1FINITY・NEC、光ネットワークコントローラ技術を用いて通信キャリアへの導入を見据えた実証実験を実施 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "a1ffbac5b401658d",
@@ -1237,7 +1172,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-30T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "bcdf9deef50256d4",
@@ -1249,7 +1184,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-30T07:35:08+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "c8c2ce62efd90434",
@@ -1261,7 +1196,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "9be278091aeecdb7",
@@ -1273,7 +1208,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
+    },
+    {
+      "id": "1ca5cbf9c13ab965",
+      "title": "三菱電機、FA機器の採用事例「岩塚製菓 沢下条工場編」公開 リニアトラックシステム採用 - オートメーション新聞WEB",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Wc2dmUFliUEZweHRlelBRRExjUExseHA5RnN1a08zd2VHOGMzMzl5M1Z2NkRWZ0lVYjRPOGpmY3FEMUk1QU5ESXVVdjlGOWlaNEg3SGFJajA4dw?oc=5",
+      "summary": "三菱電機、FA機器の採用事例「岩塚製菓 沢下条工場編」公開 リニアトラックシステム採用 オートメーション新聞WEB",
+      "source": "オートメーション新聞WEB",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-28T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "b9ae51091befced2",
@@ -1285,7 +1232,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "e2d9e59e4d9f1bc1",
@@ -1297,7 +1244,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "4a812b519b5709bc",
@@ -1309,7 +1256,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "31e55911ff9d3e2b",
@@ -1321,31 +1268,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
-      "id": "21b9a5ad4410e6c7",
-      "title": "「防衛装備品がデジタル領域に拡大」 日本企業に好機、森田NEC社長 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MeEdsT3R1N19JN1dqOGRSV1BQR2hZdTNCSU9KM2ZYMW1HdEJfZHB6OUdjZ1lIN3BYakpxdk1sVVUxcmFDTlRqZXJNNWVzSnRWcGhiQU43ai1rdEpjbHNYclpfZWJJaERidndLbw?oc=5",
-      "summary": "「防衛装備品がデジタル領域に拡大」 日本企業に好機、森田NEC社長 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "重工・防衛 Google News",
-      "category": "intl",
-      "importance": "high",
-      "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "c841ccb693315973",
-      "title": "NEC 防衛分野のスタートアップ連携を開始、無人機を活用したネットワークの実証で技術公募（11月25日） - J ディフェンス ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHZG9UdnNSN1hnUDVObEk1am9xUzhCVDMxcUhrQVNEWGFKajFuMExQRzh4TW9GcUtIX1NrQTVnVE1oZ1BhcGFiM1loQW50TlZibXJtVUZsbHNIa2Rz?oc=5",
-      "summary": "NEC 防衛分野のスタートアップ連携を開始、無人機を活用したネットワークの実証で技術公募（11月25日） J ディフェンス ニュース",
-      "source": "J ディフェンス ニュース",
-      "feed_name": "重工・防衛 Google News",
-      "category": "press",
-      "importance": "high",
-      "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "id": "5b1d3ff16ed81703",
+      "title": "世界中を飛んだ エンジンと向き合う 非破壊検査のプライド - 株式会社IHI",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1ZlZ1lnWGhOY1c3YnhydzR5LXVaaHh6Vlo2MU5GcnlYby0tVW44TGttakFTejVZRy1aejZSZExxdUYzRTlIOUhZSEVhNDVjTjlaTDBoMXptNXhXcU5qVUhxNjNhMF9kS0ZBb0NOVEhRMXhwdDhkcGctdXBtc29aM0RocU9QcFVkQ0pCcDQ2RUhnQQ?oc=5",
+      "summary": "世界中を飛んだ エンジンと向き合う 非破壊検査のプライド 株式会社IHI",
+      "source": "株式会社IHI",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-26T09:32:36+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "1bc674a84e44ae2e",
@@ -1357,7 +1292,31 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
+    },
+    {
+      "id": "21b9a5ad4410e6c7",
+      "title": "「防衛装備品がデジタル領域に拡大」 日本企業に好機、森田NEC社長 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MeEdsT3R1N19JN1dqOGRSV1BQR2hZdTNCSU9KM2ZYMW1HdEJfZHB6OUdjZ1lIN3BYakpxdk1sVVUxcmFDTlRqZXJNNWVzSnRWcGhiQU43ai1rdEpjbHNYclpfZWJJaERidndLbw?oc=5",
+      "summary": "「防衛装備品がデジタル領域に拡大」 日本企業に好機、森田NEC社長 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "重工・防衛 Google News",
+      "category": "intl",
+      "importance": "high",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:53+00:00"
+    },
+    {
+      "id": "c841ccb693315973",
+      "title": "NEC 防衛分野のスタートアップ連携を開始、無人機を活用したネットワークの実証で技術公募（11月25日） - J ディフェンス ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHZG9UdnNSN1hnUDVObEk1am9xUzhCVDMxcUhrQVNEWGFKajFuMExQRzh4TW9GcUtIX1NrQTVnVE1oZ1BhcGFiM1loQW50TlZibXJtVUZsbHNIa2Rz?oc=5",
+      "summary": "NEC 防衛分野のスタートアップ連携を開始、無人機を活用したネットワークの実証で技術公募（11月25日） J ディフェンス ニュース",
+      "source": "J ディフェンス ニュース",
+      "feed_name": "重工・防衛 Google News",
+      "category": "press",
+      "importance": "high",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "2a521e951e5a0338",
@@ -1369,7 +1328,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "b5842aa9f30a7537",
@@ -1381,7 +1340,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "a092156c5472d7d0",
@@ -1393,7 +1352,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "f074a07dd1c64b2b",
@@ -1405,7 +1364,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "5f32f245f855e74a",
@@ -1417,7 +1376,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "e5d071c5df622e64",
@@ -1429,7 +1388,55 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
+    },
+    {
+      "id": "d92c4e090b2fe1e3",
+      "title": "【第一実業】川崎重工の液化水素関連プロジェクトに、第一メカテックの自動溶接装置が採用 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03dl9LREZZOUpDVmtUY1R0azhZS0VzZnczNVItOThocU16aXdQVDhCa3lFRzM5QjNpMDF2WnlqTjQ0aGY1VjFUUTNBd2Nlc1RSdWNNMmY0YU9JaFlCVVV1VFJxYmJ5bnJnS1E?oc=5",
+      "summary": "【第一実業】川崎重工の液化水素関連プロジェクトに、第一メカテックの自動溶接装置が採用 PR TIMES",
+      "source": "PR TIMES",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "high",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
+    },
+    {
+      "id": "adc6e4df52458577",
+      "title": "現場を支えながら、自らのキャリアも動かしていく。 | キャリア採用情報 - 株式会社JERA",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WS1I0U3V1OWFuR0FLN3dfQzdtYWNscXM2SEE5Q0NTMmxId1BfRmQ3ZVNTakJCNU1QV043eVQzMktCRWE3dl9jSDhNSTMxNy1zZHZiampFTUFUSkdDXzdVTE1wUnNXRFVaM09mRVJ3?oc=5",
+      "summary": "現場を支えながら、自らのキャリアも動かしていく。 | キャリア採用情報 株式会社JERA",
+      "source": "株式会社JERA",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-26T05:54:16+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
+    },
+    {
+      "id": "82d9b2347bfe2da0",
+      "title": "培ってきた知見を武器に新たな世界を切り開く | キャリア採用情報 - 株式会社JERA",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vRTRJMnFsZ1NweG16WW85UzJBWHVSWFhaUnFGZzBLWGdkNGIyS2pSbTZ6QzRkSFdYNHplUHoxd1lPS0JtWDkzVko3U3NBU0duQzVjMzA4ZF9DZk04MVRZeUxmSzlwVExnYmJfalJn?oc=5",
+      "summary": "培ってきた知見を武器に新たな世界を切り開く | キャリア採用情報 株式会社JERA",
+      "source": "株式会社JERA",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-26T05:54:11+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
+    },
+    {
+      "id": "7286f791461339f1",
+      "title": "安心して挑む。スケールの大きさがキャリアの選択肢を広げていく。 | キャリア採用情報 - 株式会社JERA",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3SC02bmpDX3lfU0tNZWswVUZwbkt4R2F3VHh3bnhhbzc5aVVvWkR3dGQ1eE1CMjQyb21ncUlmbzRwTndIXzh6MkVVcmFWZFRMSngwRjJxSk1NWVRkSk5tcjlWOWZfMmo5Wlc2MF93?oc=5",
+      "summary": "安心して挑む。スケールの大きさがキャリアの選択肢を広げていく。 | キャリア採用情報 株式会社JERA",
+      "source": "株式会社JERA",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-26T05:54:10+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "ceb3940a2535b2eb",
@@ -1441,7 +1448,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "9f50806102cb4ecb",
@@ -1453,7 +1460,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "5d7625513ed6fe66",
@@ -1465,7 +1472,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "363557b5d31599a1",
@@ -1477,7 +1484,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "dd2dfa4b80471b8a",
@@ -1489,7 +1496,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "de65bcf217b7b67a",
@@ -1501,7 +1508,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "828e30165522b050",
@@ -1513,7 +1520,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-24T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "bd944cf591bbd51a",
@@ -1525,7 +1532,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-24T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
+    },
+    {
+      "id": "8f95f2d89a3c7db9",
+      "title": "三菱重工→外資系社長から再び“社員“へ。「人生の『挑戦回数』はあと何回か」自分らしさ貫くキャリア論 - Business Insider Japan",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUTg0YWtNZnloTTkycl9DaDd1U3ZyRUpXTnBoMEZ3N1RtRTJPT1VtdU15NHdYY255M0VpOXg3X2RGd3VWYzJ1R3JPMlotZ19VZ0QybWxaUVlpWmk1VjJ1T0VNczE3S3lWN3BLMC1BYnB5YkV6SUZ1RjFObGJORnRBeHdyVlRKOGdJemN5ejhpRkp3OEdTYzFSMA?oc=5",
+      "summary": "三菱重工→外資系社長から再び“社員“へ。「人生の『挑戦回数』はあと何回か」自分らしさ貫くキャリア論 Business Insider Japan",
+      "source": "Business Insider Japan",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-24T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "46fdeeffdd6a1b57",
@@ -1537,7 +1556,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-20T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "f65ace5e27f4b6ca",
@@ -1549,7 +1568,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-20T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "4c4a7500ab040180",
@@ -1561,7 +1580,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-19T21:01:17+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
+    },
+    {
+      "id": "9dc09f63757dac9e",
+      "title": "キャリア採用者 : 企業情報 - NEC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13ZmJ3YnEtak1yU29jZ3FUbXBaQWpIMFQ5SEpPMGloQkVCclJmSlpGM1ZHUWNJVUJMNG5wMVo0SktmZVJpbE0wOGtKQ0IyYzJrT08ybmRiOHFFc0hNN2VzV3ZMZVlETV9tVEdNRWctTURTR0p4QlQ0?oc=5",
+      "summary": "キャリア採用者 : 企業情報 NEC",
+      "source": "NEC",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-19T16:16:09+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "101e1160f09c53b7",
@@ -1573,7 +1604,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-19T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
+    },
+    {
+      "id": "80f791fd76c2d155",
+      "title": "三菱電機、ルームエアコン「霧ヶ峰」6シリーズ24機種を12月中旬より順次発売 コンパクト室外機や高さ255mm室内機を採用 - kakaku.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVc1B0cEdwSVB4WFNPRE8xVmpWM3BCb01ITGRiUVNLWExOT3dPLVBIbC1STno5bUtlTlNHLUpoUXU3eHVJYWlPWXhYUjVQdGo1Mjc3a3pjV0FlU1czeWJGVE14Zi1tOHUwVWh1TlZn?oc=5",
+      "summary": "三菱電機、ルームエアコン「霧ヶ峰」6シリーズ24機種を12月中旬より順次発売 コンパクト室外機や高さ255mm室内機を採用 kakaku.com",
+      "source": "kakaku.com",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "d74d097defd94250",
@@ -1585,7 +1628,7 @@
       "category": "jobs",
       "importance": "high",
       "published_at": "2026-11-19T06:25:04+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "66b6dedfe69635f2",
@@ -1597,7 +1640,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-18T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
+    },
+    {
+      "id": "152cf12a297832ad",
+      "title": "三菱電機、グローバルでのデジタル基盤の高度化に向けSalesforceと包括契約を締結、Agentforceを採用 - Salesforce",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTDhHYW8zM1VLUlAydENkRS0xVWljTENGQm9lZ1g3T3IwbVRyaDM1ZjJ4NkstUUVxRmhNZFlYT1JPMV8yazg1d3Z6VWwyb2cyUUFzMTE2dTJveFlKMGlpcXM4VXJsMVVpTG5mbzgwTGNSTjZRVG95RGJ4M3lGb0p2Q0o2ZzA1MU03c2RKMUl0RU9oQkRiUFZwQ2c5SQ?oc=5",
+      "summary": "三菱電機、グローバルでのデジタル基盤の高度化に向けSalesforceと包括契約を締結、Agentforceを採用 Salesforce",
+      "source": "Salesforce",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "high",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "0b811828d4ca93bd",
@@ -1609,7 +1664,31 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-16T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
+    },
+    {
+      "id": "9bb353642de1da4a",
+      "title": "製造 橋梁 F.R. | IHIインフラスクエア 採用情報サイト - 株式会社IHI",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pTVJLM3JQdnIyZ19vSnhZbEE4TXJ6dnVyY1BHcHRZOHJnWmNjbWhscmJSZUdVcE4tMXd4MGlQOVNOMmhicll4MEd0V18yZnplamNNMkQ3a1hHRzZTNkU5QU1xQmpNdGRnRjd3SElDejFOcDlPcGc?oc=5",
+      "summary": "製造 橋梁 F.R. | IHIインフラスクエア 採用情報サイト 株式会社IHI",
+      "source": "株式会社IHI",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-15T08:47:14+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
+    },
+    {
+      "id": "903f26ed62799c4b",
+      "title": "設計 防災・水門 Y.H. | IHIインフラスクエア 採用情報サイト - 株式会社IHI",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kci1KWk5OTFhESjRKWi00dVJoaG5OajdjSklfM1d3d3hkZTJrQVZ6TWYtM0dHeFBEeGdwcjk2VENsS0xJdE5jajlCMFlxU05xTDM0cHFMbDdyM3haSWN6a2tjOXZsWkVDWlltdERLdU43b2dIalE?oc=5",
+      "summary": "設計 防災・水門 Y.H. | IHIインフラスクエア 採用情報サイト 株式会社IHI",
+      "source": "株式会社IHI",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-14T23:02:12+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "3bc6e6e50e166d1c",
@@ -1621,7 +1700,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-14T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
+    },
+    {
+      "id": "cf5acbbc47f5e8b8",
+      "title": "フォトギャラリー | IHIインフラスクエア 採用情報サイト - 株式会社IHI",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iQlRQWnpUWk5qQ21ta1pGZDZyRkFpbzlYODRtYlBhM1RLVzdMSFpfcjhFWFo2Y25oc0ZyU2ZiX2N0bEI2SGpJLVZCSm5YZ0Zwb0JNYjh3MlVRaVJzV0ppUTNWM0hnQkdPWlRGcDFKaw?oc=5",
+      "summary": "フォトギャラリー | IHIインフラスクエア 採用情報サイト 株式会社IHI",
+      "source": "株式会社IHI",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-14T01:04:52+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "776b89794eb2fd52",
@@ -1633,19 +1724,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-13T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "6156fa12ea47fe7d",
-      "title": "決算プラス・インパクト銘柄 【東証プライム】寄付 … ＩＮＰＥＸ、パンパシＨＤ、三井住友トラ (11月12日発表分) - みんかぶ",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBXZlVvOW1wbUNmY3N2TmN1a0dicUpXdS1HZTktMm1TNzVGelBlcHV5dzN4UE5yOVZxVGdlNHNxQl9sZnhzM2c?oc=5",
-      "summary": "決算プラス・インパクト銘柄 【東証プライム】寄付 … ＩＮＰＥＸ、パンパシＨＤ、三井住友トラ (11月12日発表分) みんかぶ",
-      "source": "みんかぶ",
-      "feed_name": "IR・決算・受注 Google News",
-      "category": "ir",
-      "importance": "high",
-      "published_at": "2026-11-13T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "41e40e7c4034b9a8",
@@ -1657,7 +1736,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "d459d0b2956ce98a",
@@ -1669,7 +1748,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "4140da4d02b8a986",
@@ -1681,7 +1760,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "ff6c7144d743a880",
@@ -1693,7 +1772,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "fe77767e623e4000",
@@ -1705,7 +1784,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "d49c80553dc55bac",
@@ -1717,7 +1796,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
+    },
+    {
+      "id": "e7d2da993fc5bf7d",
+      "title": "TMN、NECの次期決済システムに採用 | 株式会社トランザクション・メディア・ネットワークスのプレスリリース - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55ZFh0bk44WnE0U3JoTkN3RmtfdEotV1NhdE85dXh5Sk04Wll4dUdYaXV0ZjRtUVIyWnBXdDZDWW0wbE9Pc0pOckNZMkstaE5jU3VMY0FBdW5WNHNGdUZlYUdINzAtSVdOd1E?oc=5",
+      "summary": "TMN、NECの次期決済システムに採用 | 株式会社トランザクション・メディア・ネットワークスのプレスリリース PR TIMES",
+      "source": "PR TIMES",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "b5dfbef257e52770",
@@ -1729,7 +1820,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-11T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "234bcc47ca2f3cb8",
@@ -1741,7 +1832,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-11T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "bfe5c131527bec9c",
@@ -1753,7 +1844,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-11T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
+    },
+    {
+      "id": "2ae9b060bf581ab9",
+      "title": "IHI財務役員、「本質を見抜く力」を養ってくれた上司 - 日経BizGate",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKa1dSMnY0TUVnUnRhelJLNW5OLXRlYi1tV3M4YlFOWWpQaUVVUDJrWnlaNTRVWW1BNWdqN1BWbFFyWi1wd3c4SG8zcml0Z243Yzc1al9VVENsQkN5ZUlFRWhOUnlFbjRDMVllTnNtUTg?oc=5",
+      "summary": "IHI財務役員、「本質を見抜く力」を養ってくれた上司 日経BizGate",
+      "source": "日経BizGate",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "48f2ce604058d5dd",
@@ -1765,7 +1868,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-10T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "7e2dbd0417ab8865",
@@ -1777,19 +1880,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
-    },
-    {
-      "id": "817f03d4ac335366",
-      "title": "三菱重工 原子力好調 1,000億円の成長投資も発表 | 原子力産業新聞 - 一般社団法人 日本原子力産業協会",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPM3RzZ1pNeUEtSXhBRDNtRnlaVndtQUdzakZfNFlXYW14SUs4VEtoNHAtRUVra0xHaWxodUwza2lpOU4waU9pSlppb280a0tndUxfT19nRy1xdVE?oc=5",
-      "summary": "三菱重工 原子力好調 1,000億円の成長投資も発表 | 原子力産業新聞 一般社団法人 日本原子力産業協会",
-      "source": "一般社団法人 日本原子力産業協会",
-      "feed_name": "IR・決算・受注 Google News",
-      "category": "ir",
-      "importance": "high",
-      "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
     },
     {
       "id": "2436d26444f1bbe6",
@@ -1801,7 +1892,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "761f1260da2bdee9",
@@ -1813,7 +1904,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
+    },
+    {
+      "id": "d299af876e5bce58",
+      "title": "世界初、GaN基板を採用したGaNトランジスタの周波数分散抑制を実証 - www.mitsubishielectric.co.jp",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UT3llOWZuWXRsMjdHRzVmdEVhWjdIc0tqal8ycndoWjR3S1hQbDVCNkEyUnc0amVXVk9KVlRFQXlHalhUdFVxdHZPQk9lcmhvakJzbzF0YUkyY2wwNEJtOU1sSE9lQkU?oc=5",
+      "summary": "世界初、GaN基板を採用したGaNトランジスタの周波数分散抑制を実証 www.mitsubishielectric.co.jp",
+      "source": "www.mitsubishielectric.co.jp",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "32961def2bb94b3b",
@@ -1825,7 +1928,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-08T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "dc8109641fa7faba",
@@ -1837,7 +1940,19 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-06T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:05+00:00"
+      "fetched_at": "2026-12-18T22:32:53+00:00"
+    },
+    {
+      "id": "64bf16f69031eb85",
+      "title": "決算:三菱重工が自社株買い3000億円 27年3月期の純利益32％増に上振れ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3LUhYMzlHR3FyajhlSnJrRFJaVE13V3VIUGE0a21JdWhtMkVSbVhvR0U4MEtNcTVMU2ZQZ1M5cUctS3I0enBHcDNIUWpvQTJIR1BQR1ZjWDNfc19mX05jT180enViZ1U1NEJrcg?oc=5",
+      "summary": "決算:三菱重工が自社株買い3000億円 27年3月期の純利益32％増に上振れ 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "39241cadd9b03208",
@@ -1849,7 +1964,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-06T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "7da80c9235dbe071",
@@ -1861,7 +1976,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-05T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
+    },
+    {
+      "id": "b0ec899a5d1f78db",
+      "title": "【開催レポート】NEC Spark月間「キャリアデザイン研修 」 - HRプロ",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrLWdIZ1NSY1NNVU9nZHFFMkV0U3QydEJtRzcycHNHVlBfRlZ3RFpZYkVqVmlQRHpUN19NaXhBX0RrNi1KQVdzOHJmR0txdkszQ0VIcjRINmxPWXZXLWMzNjVXNWkzYTEyb2RPLU5pSQ?oc=5",
+      "summary": "【開催レポート】NEC Spark月間「キャリアデザイン研修 」 HRプロ",
+      "source": "HRプロ",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "fetched_at": "2026-12-18T22:32:58+00:00"
     },
     {
       "id": "a2257d08dc15e17c",
@@ -1873,7 +2000,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "4fa1494db954d31a",
@@ -1885,7 +2012,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:55+00:00"
     },
     {
       "id": "abd5f1a9f4c9ab04",
@@ -1897,7 +2024,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "e59abfab74b6fd43",
@@ -1909,7 +2036,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "e899d0be39cab7ae",
@@ -1921,7 +2048,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "8b25384fc63c1845",
@@ -1933,7 +2060,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "9c356848602f9636",
@@ -1945,7 +2072,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "0a2446e7d8ffaa64",
@@ -1957,7 +2084,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "38e24fa224505a6b",
@@ -1969,7 +2096,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "1b2cb5162d99a78e",
@@ -1981,7 +2108,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "2400fc4bc300e18e",
@@ -1993,7 +2120,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "4f444d74d8d81dbc",
@@ -2005,7 +2132,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "1f87f6e6b7349018",
@@ -2017,7 +2144,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "f777606f4048940f",
@@ -2029,7 +2156,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "823eed0b6633232b",
@@ -2041,7 +2168,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "24a5e6ab2b3854a8",
@@ -2053,7 +2180,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "9ed71b85b6e66c3a",
@@ -2065,7 +2192,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     },
     {
       "id": "21b2e43ad6d8e7b3",
@@ -2077,139 +2204,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
-    },
-    {
-      "id": "c0cd00c4c2eb133b",
-      "title": "三菱商事のLNG事業が、エネルギー安定供給を支える - Mitsubishi Corporation",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uTExyZ1RtMVljdEd5STVvYVRiRHZTV1VuUE1lel9vVUFobC1rVUV6UlZQNkUtSmx2ZVRuaEZaWUU1R1pMRk52dkQzQWgzOXFLWXlUcl96cTZtLVp5dFpDeXg5VUluclliZHdhelVveERKSjZL?oc=5",
-      "summary": "三菱商事のLNG事業が、エネルギー安定供給を支える Mitsubishi Corporation",
-      "source": "Mitsubishi Corporation",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-11-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "e35308861c442918",
-      "title": "三菱商事がLNGカナダを米ファンドに一部売却 2500億円、資本効率化 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPeXNGUXZ4NUNxc29EN1l2eml4eXlzeWdoV29EQmFWMk5JdEtDVlRoWlEyVlRJWjBHaEk1MUlrcW84QnhNOUJlNmtUWTRnRG04ZDluWHBWVDdXOUdiNWFlc0ltRGdRY3p6VVBYXw?oc=5",
-      "summary": "三菱商事がLNGカナダを米ファンドに一部売却 2500億円、資本効率化 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-11-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "77fcd7e431bd2e1a",
-      "title": "日本郵船・JERAなど7社、アンモニア燃料船で世界初の試み 脱炭素化に一石 - 日経ビジネス電子版",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkMjNEdGo0YjkzOEZ6WU5aMUFkLVFGblhnWHZOMklvYTI0RVJLcnBrUUc1RV9MM003QXNNYjV3NGIxdmJQQjVGdFM1TnFCcXY3b3RPQ1RYVWZGWTVheHBPLXN1bjlLd1gyQjRDaA?oc=5",
-      "summary": "日本郵船・JERAなど7社、アンモニア燃料船で世界初の試み 脱炭素化に一石 日経ビジネス電子版",
-      "source": "日経ビジネス電子版",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-11-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "7aef74042040560e",
-      "title": "明日の決算発表予定 ＩＨＩ、三菱商など77社 (11月2日) - 株探",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lb2hUUWZuRkpSLXhIMFYyVGI0cWttbElqdXdDaGlVTXBtWWVIdFBBbVM3eXF0YThEc0lacGo1emJjWGltYzU3WlZTN1dXeXFiX2FNRU1ldkh0VGhpejJvOQ?oc=5",
-      "summary": "明日の決算発表予定 ＩＨＩ、三菱商など77社 (11月2日) 株探",
-      "source": "株探",
-      "feed_name": "IR・決算・受注 Google News",
-      "category": "ir",
-      "importance": "high",
-      "published_at": "2026-11-02T08:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:09+00:00"
-    },
-    {
-      "id": "b5effedce498f1e0",
-      "title": "日本郵船やJERAなど7社、アンモニア燃料自動車専用船の建造・運航で連携 - LOGI-BIZ online",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nMDIwWEhCZFBaaDdNZ004V2xVWnZVbHRpTndRTmhfX3FPNjV3ZnYwb0c4YktVSi02cjc4ZnJnVHd5djdxcHprMFZrZw?oc=5",
-      "summary": "日本郵船やJERAなど7社、アンモニア燃料自動車専用船の建造・運航で連携 LOGI-BIZ online",
-      "source": "LOGI-BIZ online",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "0db912316429e792",
-      "title": "日本郵船、川崎汽船、JERAなど7社 アンモニア燃料自動車船4隻を建造へ - 月刊「事業構想」オンライン",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMkRIa3JMUnB1aEIwSVMyNmljMXBSUGNGSkZBWmwtSVU4aUt6eDVGbFVManFtYU5lRXI4ZFhlNGhWSmVqZ1JYUzNPVjhkS3pKQzdpbEtidmw4dFB3UmZ6Uk94UnIxM3Fwbk50VTZPNTI5NzUzQ3czTmNneldyMHM0RERfZFRfZw?oc=5",
-      "summary": "日本郵船、川崎汽船、JERAなど7社 アンモニア燃料自動車船4隻を建造へ 月刊「事業構想」オンライン",
-      "source": "月刊「事業構想」オンライン",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "ac19c7b654ff966f",
-      "title": "ＪＥＲＡ、造船会社ら／アンモニア燃料供給網構築・船建造へ連携 - 日刊建設工業新聞",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12OXY5QXRtNTUxcEozaFd2c0VSdmdieEJGT3NGNHkwNzVBTkZZN04zMTJtQm1BMTFtRVp0T3JPcWJIUng2aS1V?oc=5",
-      "summary": "ＪＥＲＡ、造船会社ら／アンモニア燃料供給網構築・船建造へ連携 日刊建設工業新聞",
-      "source": "日刊建設工業新聞",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T21:05:42+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "18d09c58d22c8a66",
-      "title": "日本郵船やJERAなど7社、アンモニア船活用で連携 30年に車運搬船 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ocVpwWk9hSjhpRjFINjhsMmF3cktXak42ZkZ4VEFVRW5KdUhfVXFOdDhjSnV2TnhZbVBka2QyVm5Kd2hUR2hOMy1FcklsOXVuTksyWnhQbVhBbVp3TG5qb1hmSC1oYnFhdk1BUQ?oc=5",
-      "summary": "日本郵船やJERAなど7社、アンモニア船活用で連携 30年に車運搬船 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "f3c30285cef75cbb",
-      "title": "日本郵船・JERAなど7社／アンモニア燃料船4隻建造、商用供給網を構築 - 物流ニュースのLNEWS",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2akRwMVU5emN5N0Rpc3pBVWVjUU9SUW5kcGZ0Nmk3SU95MXRJZWZOWFVBTjFTZG9BQUV1aFdRSThhRjRSOC0tdEVfLTZfZ3U4LWlUZQ?oc=5",
-      "summary": "日本郵船・JERAなど7社／アンモニア燃料船4隻建造、商用供給網を構築 物流ニュースのLNEWS",
-      "source": "物流ニュースのLNEWS",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "26e8a848f473410a",
-      "title": "アンモニア燃料自動車専用船4隻の建造・運航およびアンモニアバンカリング事業の商用化について - 日本郵船株式会社",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXZ1Y4QWtVeGJiMkFydnBsYkNSOWlxX2ZUNTZIandBT2FtbFg3dkI2Qm1PYTNlQk9qekpnLVVwQjdqdi12ZkpvTDRxRW9zTlhpRmxyYzEycE1Cdw?oc=5",
-      "summary": "アンモニア燃料自動車専用船4隻の建造・運航およびアンモニアバンカリング事業の商用化について 日本郵船株式会社",
-      "source": "日本郵船株式会社",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
-    },
-    {
-      "id": "06d11dbb9ab76b2e",
-      "title": "アンモニア船普及へ日本連合 日本郵船、ＪＥＲＡなど７社 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1famdRSFlrdUNBVUZOZVlSVzNHNzg3RVVXOUx0VFY0S2I4Vm92SkRBMHhwcUgzU3VycTVxT1l5bE5ua1pfcWVYNTBiVDBhTEV3R0o0MUNTclViTDlCTTFvYVNXVQ?oc=5",
-      "summary": "アンモニア船普及へ日本連合 日本郵船、ＪＥＲＡなど７社 時事ドットコム",
-      "source": "時事ドットコム",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2026-12-18T18:31:07+00:00"
+      "fetched_at": "2026-12-18T22:32:57+00:00"
     }
   ]
 }
