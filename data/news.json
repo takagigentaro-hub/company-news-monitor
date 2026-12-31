@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:45:30+00:00",
+  "generated_at": "2026-12-31T19:15:33+00:00",
   "item_count": 180,
   "feeds": [
     {
@@ -56,7 +56,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-31T10:24:26+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "9d5cc500e9a98367",
@@ -68,7 +68,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-29T10:55:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "c3ebe4a0faec402d",
@@ -80,7 +80,31 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-29T10:15:49+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
+    },
+    {
+      "id": "e1e8c2f3d44af69a",
+      "title": "川崎重工(7012)の株価、今後の焦点は航空宇宙の下期利益580億円 - 日本投資機構株式会社",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xX2RvVWlTVVB1Y3dGS3otcExqZ2RqTFZBM1VQRnlWRmZmNml3TkFwRWkxRk4xeGh3WnNRaDJGcXNmRkpfS3c5bmxTdUM3bE9jbjBWSjgyMlI5Zw?oc=5",
+      "summary": "川崎重工(7012)の株価、今後の焦点は航空宇宙の下期利益580億円 日本投資機構株式会社",
+      "source": "日本投資機構株式会社",
+      "feed_name": "重工・防衛 Google News",
+      "category": "stocks",
+      "importance": "high",
+      "published_at": "2026-12-29T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:27+00:00"
+    },
+    {
+      "id": "6139424027f270a2",
+      "title": "INPEX(1605)の株価は今後どうなる？配当・将来性と上がらない理由を解説 - 日本投資機構株式会社",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56MEVwN2I4Z1psdlZNOHBSdjRPZEpoemgwX0FWRGJiM1VSSEdVc1ZtTmo5UmhPY19CVF91VHNsb1NsYmtIM25kTGdWVjlEb3Y5RGdzSFdTNngxdw?oc=5",
+      "summary": "INPEX(1605)の株価は今後どうなる？配当・将来性と上がらない理由を解説 日本投資機構株式会社",
+      "source": "日本投資機構株式会社",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-29T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "d69b819d119ae6f4",
@@ -92,19 +116,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-29T00:55:27+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
-    },
-    {
-      "id": "a816e81a02230417",
-      "title": "【三菱重工】センカン・プンゴルLRTに新車両8編成を追加受注、合計33編成へ！全自動無人運転（AGT）を採用 - 旅とおでかけ 鉄道チャンネル",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hbXBTVUxqRm1Nck93NHhSUmpYTnZ5UDR6T3BZWTYzRFo3azZONS12Sktqb2F0Q1hCdjRWdjQ1SkJzWGYwYzh5VWd6RlM?oc=5",
-      "summary": "【三菱重工】センカン・プンゴルLRTに新車両8編成を追加受注、合計33編成へ！全自動無人運転（AGT）を採用 旅とおでかけ 鉄道チャンネル",
-      "source": "旅とおでかけ 鉄道チャンネル",
-      "feed_name": "重工・防衛 Google News",
-      "category": "jobs",
-      "importance": "high",
-      "published_at": "2026-12-29T00:00:49+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "774a412478353f82",
@@ -116,19 +128,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-26T04:55:38+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
-    },
-    {
-      "id": "ace67cde4ec7563b",
-      "title": "「防衛費5割増」で川崎重工を買った人の誤算…売上の8割を占めるのは“防衛以外”だった - 現代ビジネス",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BZHpGbkUyeGpObzJvMjZqeEhqY0dDaEF4U3ZnZmpXeXlaeThxRU04VkQ1a0t5TVUtRTNFRkRsekRDY2tqSHplVXctazNIV195ZTBqY3Vn?oc=5",
-      "summary": "「防衛費5割増」で川崎重工を買った人の誤算…売上の8割を占めるのは“防衛以外”だった 現代ビジネス",
-      "source": "現代ビジネス",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-12-25T02:09:29+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "01ef8d3b37d92022",
@@ -140,7 +140,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-24T15:42:36+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "ebad739078dc8076",
@@ -152,7 +152,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-24T14:30:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "0b10128862e6ee58",
@@ -164,7 +164,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-24T11:35:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "5668a5269d02d153",
@@ -176,7 +176,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-24T09:25:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "7773196396042521",
@@ -188,7 +188,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-24T08:41:02+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
+    },
+    {
+      "id": "6f99b662397ea6d6",
+      "title": "民間商業宇宙ステーションの開発・運営を目指す米Starlab Spaceへ出資 - www.mitsubishielectric.co.jp",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQMnN3UlU3a2tyYURKdlBad1VlTS1WR3F4N2Z3SDMwZ2pLYnpUek9Ma3VMWFE1ekVraXRCUjg0VXZRQUVfMmJFUXJqLXRxLTVaakRSN3U0b2RQLU1IVjAwQ1d0eC1wTkE?oc=5",
+      "summary": "民間商業宇宙ステーションの開発・運営を目指す米Starlab Spaceへ出資 www.mitsubishielectric.co.jp",
+      "source": "www.mitsubishielectric.co.jp",
+      "feed_name": "重工・防衛 Google News",
+      "category": "press",
+      "importance": "high",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "a611ea31175f920a",
@@ -200,7 +212,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "aca7a1047f6279ec",
@@ -212,7 +224,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T06:51:31+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "190b4bac19e1de32",
@@ -224,7 +236,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T06:02:32+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "30a0609f8edb7efe",
@@ -236,7 +248,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T05:24:17+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "018b07259220dfa4",
@@ -248,19 +260,7 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-23T02:16:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
-    },
-    {
-      "id": "a9309f9ff3b39e3b",
-      "title": "NEC、「PostgreSQLパッチサービス」にセキュリティ特化の新メニュー「Patch-D」を追加 | 日本電気株式会社のプレスリリース - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfSWQwV3Q3UjMzNTdoZW9PdkRUSlFERnRVNFV6bTRVZ1NlUE9JcXpMM1ZMYl9CQ0x0NzdRMUNtYnkxa2lOdGNQTmQ4S1lPUzAtX2dhSXFxd1RJTmlHbEc3TFdFN1dLS2NPQXh3?oc=5",
-      "summary": "NEC、「PostgreSQLパッチサービス」にセキュリティ特化の新メニュー「Patch-D」を追加 | 日本電気株式会社のプレスリリース PR TIMES",
-      "source": "PR TIMES",
-      "feed_name": "重工・防衛 Google News",
-      "category": "press",
-      "importance": "high",
-      "published_at": "2026-12-23T02:00:02+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "64fb364dc4b94c71",
@@ -272,7 +272,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-23T01:59:03+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "8f0c57b94d2f9b56",
@@ -284,7 +284,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T01:00:03+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "bc054cad66791868",
@@ -296,19 +296,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-23T01:00:03+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
-    },
-    {
-      "id": "6f99b662397ea6d6",
-      "title": "民間商業宇宙ステーションの開発・運営を目指す米Starlab Spaceへ出資 - www.mitsubishielectric.co.jp",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQMnN3UlU3a2tyYURKdlBad1VlTS1WR3F4N2Z3SDMwZ2pLYnpUek9Ma3VMWFE1ekVraXRCUjg0VXZRQUVfMmJFUXJqLXRxLTVaakRSN3U0b2RQLU1IVjAwQ1d0eC1wTkE?oc=5",
-      "summary": "民間商業宇宙ステーションの開発・運営を目指す米Starlab Spaceへ出資 www.mitsubishielectric.co.jp",
-      "source": "www.mitsubishielectric.co.jp",
-      "feed_name": "重工・防衛 Google News",
-      "category": "press",
-      "importance": "high",
-      "published_at": "2026-12-23T00:48:16+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "e07db99aa6f089ce",
@@ -320,7 +308,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T00:18:01+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "2776186db03b93d2",
@@ -332,7 +320,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-22T20:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "1e512bcfd760ded3",
@@ -343,8 +331,8 @@
       "feed_name": "エネルギー・中東 Google News",
       "category": "energy",
       "importance": "high",
-      "published_at": "2026-12-22T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "published_at": "2026-12-22T06:20:01+00:00",
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "84f3ce4c19b481f3",
@@ -356,7 +344,7 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-22T04:10:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "7735989e3be32e1d",
@@ -368,7 +356,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-22T02:55:29+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "4b5789cc0cffa96d",
@@ -380,7 +368,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-22T01:00:02+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "7583b18528c0f005",
@@ -392,7 +380,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-21T23:00:12+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "9932777f0638d108",
@@ -404,7 +392,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-21T20:00:20+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "a11c93ef0eb90700",
@@ -416,7 +404,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "6301101259cb35db",
@@ -428,7 +416,7 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "f9100c4faa62f33b",
@@ -440,7 +428,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "98461dec395acf91",
@@ -452,7 +440,19 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
+    },
+    {
+      "id": "dd2fe6e83d104713",
+      "title": "日揮グローバル、パプアＬＮＧを正式受注 - 化学工業日報 電子版",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLRmJrQU9BS20xVFJKSHpBcTRfaW12OU5VT01ob19NUE1CTFZsQ0hXRjU0QlFzeFMxY1hURnNIRnkwUVQyZWlxOUxMSU1xdFFqOGc4?oc=5",
+      "summary": "日揮グローバル、パプアＬＮＧを正式受注 化学工業日報 電子版",
+      "source": "化学工業日報 電子版",
+      "feed_name": "エネルギー・中東 Google News",
+      "category": "press",
+      "importance": "high",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "5dc51e9302676b51",
@@ -464,7 +464,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "cdbee30b7df05f03",
@@ -476,7 +476,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-21T06:47:36+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "2dac98cfef6be710",
@@ -488,31 +488,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-21T05:08:01+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
-    },
-    {
-      "id": "dd2fe6e83d104713",
-      "title": "日揮グローバル、パプアＬＮＧを正式受注 - 化学工業日報 電子版",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLRmJrQU9BS20xVFJKSHpBcTRfaW12OU5VT01ob19NUE1CTFZsQ0hXRjU0QlFzeFMxY1hURnNIRnkwUVQyZWlxOUxMSU1xdFFqOGc4?oc=5",
-      "summary": "日揮グローバル、パプアＬＮＧを正式受注 化学工業日報 電子版",
-      "source": "化学工業日報 電子版",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "press",
-      "importance": "high",
-      "published_at": "2026-12-20T20:04:31+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
-    },
-    {
-      "id": "70ebf81e515a7443",
-      "title": "日揮と現代建設、パプアＬＮＧプラント受注 - NNAアジア",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2X01qTDJsdWJlVTFsNnQ0cTZ0NzBKSGZIUGR3bDBXUFdCcFVrZzNaazdCdWlNNkJXcDZfMk1ZT3diN2Z2R3c?oc=5",
-      "summary": "日揮と現代建設、パプアＬＮＧプラント受注 NNAアジア",
-      "source": "NNAアジア",
-      "feed_name": "IR・決算・受注 Google News",
-      "category": "ir",
-      "importance": "high",
-      "published_at": "2026-12-20T15:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "7500b7cadb7ba51a",
@@ -524,7 +500,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-18T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "67a4ccfd89f71236",
@@ -536,7 +512,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-18T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "5a5e4ddfa04a3e34",
@@ -548,7 +524,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-18T03:34:03+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "50b74b8e8b647cb8",
@@ -560,7 +536,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-17T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "a2845e1d8116de71",
@@ -572,7 +548,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-17T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "9c1e6b569b233be7",
@@ -584,7 +560,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-17T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "da7ac56dbd194e6e",
@@ -596,7 +572,7 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-17T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "fb74a242e80bd022",
@@ -608,7 +584,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-17T06:24:55+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "f4ee7104cb3ca045",
@@ -620,7 +596,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "8dd04c2af44a9b20",
@@ -632,7 +608,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "6957cddbbd759414",
@@ -644,7 +620,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "79f4577c9be74e41",
@@ -656,7 +632,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "c9a05aefc5ce9770",
@@ -668,7 +644,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "288b36cfab9bbb21",
@@ -680,7 +656,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "61fb18cf47deb5d4",
@@ -692,7 +668,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "886f56e80c5587c9",
@@ -704,7 +680,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "15a65385de71b6bc",
@@ -716,7 +692,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "70689a29dc704505",
@@ -728,7 +704,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "70affc9e90ff1090",
@@ -740,7 +716,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "6c9a85d0a07478b7",
@@ -752,7 +728,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "9011249368a9a078",
@@ -764,7 +740,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
+    },
+    {
+      "id": "36bca609dd4fb9a5",
+      "title": "三菱重工、ベトナムでガスタービン連続受注 発電所向け - 日刊工業新聞",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yaW9FOEM3TGJHd2Y0M3BPc2g3WlVicjdoTlcySkh4SUZrb0pGWGFLLXVvTklXVEtBNmRRdHZtaFhnSU9ONlczVjBRejRCRVFzVmxVOGw5Wmo?oc=5",
+      "summary": "三菱重工、ベトナムでガスタービン連続受注 発電所向け 日刊工業新聞",
+      "source": "日刊工業新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "5acc8167a9a727ee",
@@ -776,19 +764,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-14T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
-    },
-    {
-      "id": "62a2a0de73623d94",
-      "title": "ＩＮＰＥＸや石油資源が安い、中東情勢の緊張緩和期待でＷＴＩは４カ月ぶり安値 - 株探",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxNFlpX3V2dmhvUFNOdlVnVFZUV2dERVNxUkxLdU1GbHBuZGFfRjR2RloxRzJ6NGJOZ2pibTVmMWthZjNtajVZUWVlbjc1UnhxWXN6UU9lNDJNMU16bVJDdw?oc=5",
-      "summary": "ＩＮＰＥＸや石油資源が安い、中東情勢の緊張緩和期待でＷＴＩは４カ月ぶり安値 株探",
-      "source": "株探",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "395ba56ec4bfc91e",
@@ -800,7 +776,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "3fbbc4677e105ddc",
@@ -812,7 +788,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "15a0d106a8fd2078",
@@ -824,7 +800,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-13T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "1c1fb68f5e8b09bc",
@@ -836,7 +812,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-11T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "2d8d43f3792eba5d",
@@ -848,7 +824,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-11T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "ad6353538fbe9b5d",
@@ -860,7 +836,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-12-11T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "2ecc03ae970a552d",
@@ -872,7 +848,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-10T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "c20e5a582b770ad1",
@@ -884,7 +860,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-10T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "3ac5006fafdbd895",
@@ -896,7 +872,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "82190547cc589b8b",
@@ -908,7 +884,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "1e27e120a1b6934f",
@@ -920,7 +896,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "342fc8a31a0261b8",
@@ -932,7 +908,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "ce5e1b917fdbacdc",
@@ -944,7 +920,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "1d515db373156499",
@@ -956,7 +932,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "2294cde26e9b6874",
@@ -968,7 +944,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "dc418170412b12a2",
@@ -980,7 +956,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "3c301819d006758f",
@@ -992,7 +968,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "fa5d5423eefb0181",
@@ -1004,7 +980,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "ecc781d8f7ce8e02",
@@ -1016,7 +992,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "68c3d303ffeed2de",
@@ -1028,7 +1004,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-08T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "8a9cd20bccfa8d8e",
@@ -1040,7 +1016,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "a8ec5332c641c3fc",
@@ -1052,7 +1028,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "07617f7d2ad7a651",
@@ -1064,7 +1040,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "30804358d3ce212d",
@@ -1076,7 +1052,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "bfb016007a95a145",
@@ -1088,7 +1064,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-05T20:04:01+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "32dceb8845c9bbc5",
@@ -1100,7 +1076,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-04T09:34:06+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "f4db4834317fc6ec",
@@ -1112,7 +1088,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "63815757c64a1cd9",
@@ -1124,7 +1100,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "69ba68ebbbd03c25",
@@ -1136,19 +1112,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
-    },
-    {
-      "id": "d747101ffad12173",
-      "title": "【先進4社事例】社員一人ひとりのキャリア自律を実現するには？ 中外製薬・三菱電機らの“やらされ感”を払拭する仕組み - HRプロ",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aWmk3a1Z6SE9sVnZZM1M5N2ZLb0R2YmY2NWk3UklWUTBFSEktWGRZLWR5bVJCSHhWSF9XUzREOXBmOFQzYldTNVhyYVdUYmlQc2tiSGx1RVlwMEU3cmgyRg?oc=5",
-      "summary": "【先進4社事例】社員一人ひとりのキャリア自律を実現するには？ 中外製薬・三菱電機らの“やらされ感”を払拭する仕組み HRプロ",
-      "source": "HRプロ",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-12-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "9a5609455c7bb745",
@@ -1160,7 +1124,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-04T06:27:37+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "84bb951beee25139",
@@ -1172,19 +1136,19 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "189cd40df73bba97",
-      "title": "気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定 - NEC",
+      "title": "NEC、気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定 - NEC",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84YlRXYTBCaTRuNkMwYzdHcTc4dW5ldlVjUnBOc3g0TC1IallDSWNaVlZMNFBXVDBES243bXgyc0dWT3NvZEhZckxjXzl0aFRMN2Fnd3M5ZTdWQjB1bnc?oc=5",
-      "summary": "気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定 NEC",
+      "summary": "NEC、気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定 NEC",
       "source": "NEC",
       "feed_name": "重工・防衛 Google News",
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "89dab66483872cb9",
@@ -1196,7 +1160,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "3f49a565fceca41c",
@@ -1208,7 +1172,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-02T21:04:53+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "b0435efaa143adc9",
@@ -1220,7 +1184,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "e360bfdfbffa06b9",
@@ -1232,7 +1196,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "c9050d5bcec5294e",
@@ -1244,7 +1208,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-01T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "44aff904d0340cb9",
@@ -1256,7 +1220,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-12-01T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "bcdf9deef50256d4",
@@ -1268,7 +1232,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-30T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "a1ffbac5b401658d",
@@ -1280,7 +1244,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-30T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "c8c2ce62efd90434",
@@ -1292,7 +1256,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "9be278091aeecdb7",
@@ -1304,7 +1268,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "1ca5cbf9c13ab965",
@@ -1316,7 +1280,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "e2d9e59e4d9f1bc1",
@@ -1328,7 +1292,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "b9ae51091befced2",
@@ -1340,7 +1304,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "31e55911ff9d3e2b",
@@ -1352,7 +1316,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "5b1d3ff16ed81703",
@@ -1364,7 +1328,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-26T09:32:36+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "1bc674a84e44ae2e",
@@ -1376,7 +1340,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "21b9a5ad4410e6c7",
@@ -1388,7 +1352,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "b5842aa9f30a7537",
@@ -1400,7 +1364,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "c841ccb693315973",
@@ -1412,7 +1376,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "f074a07dd1c64b2b",
@@ -1424,7 +1388,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "e5d071c5df622e64",
@@ -1436,7 +1400,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "9f2fdc4aa5cfebb1",
@@ -1448,7 +1412,7 @@
       "category": "jobs",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "adc6e4df52458577",
@@ -1460,7 +1424,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-26T05:54:16+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "82d9b2347bfe2da0",
@@ -1472,7 +1436,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-26T05:54:11+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "7286f791461339f1",
@@ -1484,7 +1448,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-26T05:54:10+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "ceb3940a2535b2eb",
@@ -1496,7 +1460,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "9f50806102cb4ecb",
@@ -1508,7 +1472,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "363557b5d31599a1",
@@ -1520,7 +1484,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "5d7625513ed6fe66",
@@ -1532,7 +1496,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "de65bcf217b7b67a",
@@ -1544,7 +1508,19 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
+    },
+    {
+      "id": "dd2dfa4b80471b8a",
+      "title": "NEC、防衛分野のスタートアップ技術を公募 - 無人機による通信ネットワークを実証へ - マイナビニュース",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11YXRLWHV3STVvV3p2Z1gxeVFWYjVYbnZjTEJyNmJXRGpvZDN5UFdRTzNMM1hMTkpOWDdfTlVEbG96Z0w0dVFyNkhNMWFVSTM0MUM1UTZ2bXdnal9XbTdBTy1SRTZtUUlx?oc=5",
+      "summary": "NEC、防衛分野のスタートアップ技術を公募 - 無人機による通信ネットワークを実証へ マイナビニュース",
+      "source": "マイナビニュース",
+      "feed_name": "重工・防衛 Google News",
+      "category": "press",
+      "importance": "high",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "828e30165522b050",
@@ -1556,7 +1532,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-24T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "8f95f2d89a3c7db9",
@@ -1568,7 +1544,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-24T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "46fdeeffdd6a1b57",
@@ -1580,7 +1556,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-20T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "4c4a7500ab040180",
@@ -1592,7 +1568,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-19T21:01:17+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "9dc09f63757dac9e",
@@ -1604,7 +1580,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-19T16:16:09+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "0cece01e3e3c9abb",
@@ -1616,7 +1592,19 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-19T14:18:16+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
+    },
+    {
+      "id": "101e1160f09c53b7",
+      "title": "ベトナムのオモン第3発電所向けに最新鋭JAC形ガスタービン2台を受注115.5万kW級GTCC発電設備の中核を担い2030年の完成目指す | 三菱重工 - Mitsubishi Heavy Industries, Ltd.",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OZHhGcGFsRE5wbUl0alpwSFA3Vnd4YlgzVFhGLXFfYWpfckZLTldxVDg5eXUxek56eDVVX3JOLVZyT2FUM3BRdmhLWXRSdjdmYUo4?oc=5",
+      "summary": "ベトナムのオモン第3発電所向けに最新鋭JAC形ガスタービン2台を受注115.5万kW級GTCC発電設備の中核を担い2030年の完成目指す | 三菱重工 Mitsubishi Heavy Industries, Ltd.",
+      "source": "Mitsubishi Heavy Industries, Ltd.",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "68f1f8ba9f9795f2",
@@ -1628,7 +1616,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-19T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "80f791fd76c2d155",
@@ -1640,7 +1628,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-19T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "d74d097defd94250",
@@ -1652,7 +1640,7 @@
       "category": "jobs",
       "importance": "high",
       "published_at": "2026-11-19T06:25:04+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "66b6dedfe69635f2",
@@ -1664,7 +1652,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-18T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "df8b8d388d15a479",
@@ -1676,7 +1664,7 @@
       "category": "jobs",
       "importance": "high",
       "published_at": "2026-11-18T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "0b811828d4ca93bd",
@@ -1688,7 +1676,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-16T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "9bb353642de1da4a",
@@ -1700,7 +1688,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-15T08:47:14+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "903f26ed62799c4b",
@@ -1712,7 +1700,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-14T23:02:12+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "3bc6e6e50e166d1c",
@@ -1724,7 +1712,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-14T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "cf5acbbc47f5e8b8",
@@ -1736,7 +1724,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-14T01:04:52+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "776b89794eb2fd52",
@@ -1748,7 +1736,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-13T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "ada03f59e17304ab",
@@ -1760,7 +1748,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-13T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "3a9162cc7bea496d",
@@ -1772,7 +1760,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-13T07:41:12+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "b0051ad3cb6fc337",
@@ -1784,19 +1772,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
-    },
-    {
-      "id": "41e40e7c4034b9a8",
-      "title": "(株)ＩＮＰＥＸ【1605】：決算情報 - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mZTdiQTE0QWR5R0xaSU5hbFhaR1VSZVhYV0ItZjdKbC1UUW5manV0VnRkbEx0d1g1Q3BQLXpIMm1uSllMWFBIczFISWZacFc3X1ZDLTJQWDY1Z3BRUFZXUA?oc=5",
-      "summary": "(株)ＩＮＰＥＸ【1605】：決算情報 Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "feed_name": "IR・決算・受注 Google News",
-      "category": "ir",
-      "importance": "high",
-      "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "d459d0b2956ce98a",
@@ -1808,7 +1784,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "4140da4d02b8a986",
@@ -1820,7 +1796,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "ff6c7144d743a880",
@@ -1832,7 +1808,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "fe77767e623e4000",
@@ -1844,7 +1820,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "dbf8e1e6371bf930",
@@ -1856,7 +1832,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "b5dfbef257e52770",
@@ -1868,19 +1844,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-11T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
-    },
-    {
-      "id": "e7321d4648c3b258",
-      "title": "決算:日揮HD純利益19%増に上振れ 27年3月期、中東の工事リスク低下 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qejFfSXg4ZzQwb3UyWHIyaklvOHVjZ1hubVJoNW1naTVYa2tjUTJnLU9qekpOV00wWnIwN0ZZYVIwYzBmbXN0NFcwc2F3aE1CRUMxOHFFT29lTm4xVW1MTER4Y3k5NGxWTE41Rw?oc=5",
-      "summary": "決算:日揮HD純利益19%増に上振れ 27年3月期、中東の工事リスク低下 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "IR・決算・受注 Google News",
-      "category": "ir",
-      "importance": "high",
-      "published_at": "2026-11-11T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "234bcc47ca2f3cb8",
@@ -1892,7 +1856,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-11T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "bfe5c131527bec9c",
@@ -1904,7 +1868,19 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-11T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
+    },
+    {
+      "id": "1043daba045ea128",
+      "title": "【決算速報】日揮Ｈ、中間経常35,769百万。(アイフィス株予報) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNHc4Wms3d19ITnhBZVhNZV9qdDVmQm9nUm0tN2dXNnF6RHliUXlRQlJ4NUdvY0p1OXAyYWpva2VDcnVENHVPY2FTZ2tfcjFCUm9PVnEwSmx2dWtuU0d0ZWN5V0p6UnVUNmZOUXRqQ25MZ0JtLXdFT3R2N01EWW94VmwxOGJSM1k?oc=5",
+      "summary": "【決算速報】日揮Ｈ、中間経常35,769百万。(アイフィス株予報) Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "2ae9b060bf581ab9",
@@ -1916,7 +1892,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-11T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "48f2ce604058d5dd",
@@ -1928,19 +1904,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-10T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
-    },
-    {
-      "id": "ae41229923d600ba",
-      "title": "決算:川崎重工の純利益9%増1180億円 27年3月期に上方修正、エネ拡大 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1SDZFZG5WUjEtdFVxN25rSC1BRER0MmQwNUJkUnVuSVQ5dWlFTzcyY0tZLUlFZkJia0V3U19YY3p2SXBxbHl3UUFhSXplRE9yVnFyWlFsVjdpdG5LcUU0LXQ2ZzZWNVQxUzlEUA?oc=5",
-      "summary": "決算:川崎重工の純利益9%増1180億円 27年3月期に上方修正、エネ拡大 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "IR・決算・受注 Google News",
-      "category": "ir",
-      "importance": "high",
-      "published_at": "2026-11-10T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "7e2dbd0417ab8865",
@@ -1952,7 +1916,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "2436d26444f1bbe6",
@@ -1964,7 +1928,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "d299af876e5bce58",
@@ -1976,7 +1940,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "32961def2bb94b3b",
@@ -1988,7 +1952,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-08T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "27458c8a1131adec",
@@ -2000,7 +1964,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-06T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "64bf16f69031eb85",
@@ -2012,7 +1976,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-06T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "39241cadd9b03208",
@@ -2024,7 +1988,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-06T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "d953aac5966eaf8a",
@@ -2036,7 +2000,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-05T23:33:42+00:00",
-      "fetched_at": "2026-12-31T11:45:23+00:00"
+      "fetched_at": "2026-12-31T19:15:27+00:00"
     },
     {
       "id": "7da80c9235dbe071",
@@ -2048,7 +2012,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-05T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "587bcc3cfce58037",
@@ -2060,7 +2024,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-05T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "b0ec899a5d1f78db",
@@ -2072,7 +2036,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-05T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:28+00:00"
+      "fetched_at": "2026-12-31T19:15:31+00:00"
     },
     {
       "id": "a2257d08dc15e17c",
@@ -2084,7 +2048,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "4fa1494db954d31a",
@@ -2096,7 +2060,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:25+00:00"
+      "fetched_at": "2026-12-31T19:15:28+00:00"
     },
     {
       "id": "abd5f1a9f4c9ab04",
@@ -2108,19 +2072,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
-    },
-    {
-      "id": "e59abfab74b6fd43",
-      "title": "千代田化工建設(株)【6366】：決算情報 - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KdHJhLUgwWUNJcm9POGRLTlpHMVpFWEtVdFJuSXQzUzJScjRVek15amJmR0NCMjFOUUd2YTlvLVN2VU1zclp4S1l1WFhqYjRQbHN2Z2Rlck9IR0c5Zm5PTw?oc=5",
-      "summary": "千代田化工建設(株)【6366】：決算情報 Yahoo!ファイナンス",
-      "source": "Yahoo!ファイナンス",
-      "feed_name": "IR・決算・受注 Google News",
-      "category": "ir",
-      "importance": "high",
-      "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "e899d0be39cab7ae",
@@ -2132,7 +2084,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "8b25384fc63c1845",
@@ -2144,7 +2096,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "38e24fa224505a6b",
@@ -2156,7 +2108,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "0a2446e7d8ffaa64",
@@ -2168,7 +2120,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "1b2cb5162d99a78e",
@@ -2180,7 +2132,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "2400fc4bc300e18e",
@@ -2192,7 +2144,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     },
     {
       "id": "4f444d74d8d81dbc",
@@ -2204,7 +2156,55 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2026-12-31T11:45:27+00:00"
+      "fetched_at": "2026-12-31T19:15:30+00:00"
+    },
+    {
+      "id": "1f87f6e6b7349018",
+      "title": "ＩＨＩ[7013]：2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GaEN5Y2JGaTVMMGpSTUl6WWRLRlBWV0RCVXZiSy1uNWFPeUlQMi1lSXZSQUVfNHI4Ui1ZOGdvYXgwS0k0dUJPTU9SZEVnQWl5TUZqTkU3M3VkcVVOUmtnSFgtempJZ3RZQXc?oc=5",
+      "summary": "ＩＨＩ[7013]：2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結） 2026年11月4日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:30+00:00"
+    },
+    {
+      "id": "687043bea9060cc7",
+      "title": "【決算速報】ＩＨＩ、中間税引前122,750百万。(アイフィス株予報) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdGhoQXdTNFU3SXpUNHk1SHhnb0pkaUVpbEJXNE1VOGVzdnVXY2lVTjBPY0VTejNCRk53c1NUQU9nNXFPemhMMDlSNUZHN3ZhcENmYTFmWUNzaFlkb2d2ZmJ6b1c2UXdMRDhadklfNzc1cHotM080T3RPQnV0eWprQ0YwcThmUXc?oc=5",
+      "summary": "【決算速報】ＩＨＩ、中間税引前122,750百万。(アイフィス株予報) Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:30+00:00"
+    },
+    {
+      "id": "f777606f4048940f",
+      "title": "話題株ピックアップ【夕刊】（2）：ＩＨＩ、ＤＴＳ、カナデン - 株探",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96YUN1TUpQSU9jU3lpSDZqQ1VMMHpNRU40MXVBRmJPcTlTdVlLVlJ4VGlHc1g0b3FMejAzVVNUWExjLTlrNDJ3MkJkQzRqaEZhTUZycFN1ZUJrRnlfZjltZA?oc=5",
+      "summary": "話題株ピックアップ【夕刊】（2）：ＩＨＩ、ＤＴＳ、カナデン 株探",
+      "source": "株探",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:30+00:00"
+    },
+    {
+      "id": "24a5e6ab2b3854a8",
+      "title": "千代田化工建設[6366]：2027年3月期 第2四半期 決算概要 2026年11月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SNzdRWEpva0I4ZExlNG5GOGJTcmFtc0hNOG5FUElzXzYwYkFSM3VfMWtpVE9SUUFveENmWXQ0VW1TN2RhYS1Zb0s4SzVfb180OS1BamlYblk2dmN5SS1jYUxsdW94aFEwcEE?oc=5",
+      "summary": "千代田化工建設[6366]：2027年3月期 第2四半期 決算概要 2026年11月4日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "fetched_at": "2026-12-31T19:15:30+00:00"
     }
   ]
 }
