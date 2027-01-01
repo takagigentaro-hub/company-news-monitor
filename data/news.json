@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:01:25+00:00",
+  "generated_at": "2027-01-01T17:49:43+00:00",
   "item_count": 180,
   "feeds": [
     {
@@ -35,11 +35,6 @@
   ],
   "errors": [
     {
-      "name": "IR・決算・受注 Google News",
-      "url": "https://news.google.com/rss/search?q=%28%E4%B8%89%E8%8F%B1%E9%87%8D%E5%B7%A5+OR+%E5%B7%9D%E5%B4%8E%E9%87%8D%E5%B7%A5+OR+IHI+OR+INPEX+OR+JERA+OR+%E6%97%A5%E6%8F%AE+OR+%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%96%E5%B7%A5%29+%28IR+OR+%E6%B1%BA%E7%AE%97+OR+%E5%8F%97%E6%B3%A8+OR+%E4%B8%AD%E6%9C%9F%E7%B5%8C%E5%96%B6%E8%A8%88%E7%94%BB+OR+%E6%A5%AD%E7%B8%BE%29&hl=ja&gl=JP&ceid=JP:ja",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
       "name": "防衛省 新着情報",
       "url": "https://www.mod.go.jp/j/press/rss/news.xml",
       "error": "HTTPError: HTTP Error 404: Not Found"
@@ -60,8 +55,104 @@
       "feed_name": "重工・防衛 Google News",
       "category": "news",
       "importance": "high",
-      "published_at": "2026-12-31T05:00:04+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "published_at": "2026-12-31T13:05:26+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "f44e5697f372f6c2",
+      "title": "(株)ＩＨＩ【7013】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zck1TWmFaazRoQWltM0NyTlhnTUhXRTdKaXVPTFJWSEpaX2tTRzVmbGRHRDNBVnBrMEFteTFVVEFoQU8ySkMxZkhUMXdaandmUkE?oc=5",
+      "summary": "(株)ＩＨＩ【7013】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "重工・防衛 Google News",
+      "category": "stocks",
+      "importance": "high",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "8402866f2ffb02a8",
+      "title": "ＮＥＣ【6701】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yT3ExbkM2eHoxSXJTdUZVU0FLSXlHbzhkNmVGVy12b0duX3VmQVFUYVloWENpWTVnVV85ZW91QUlMWDlveklabW1BSFk0bW5KY0E?oc=5",
+      "summary": "ＮＥＣ【6701】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "重工・防衛 Google News",
+      "category": "stocks",
+      "importance": "high",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "ccdffa87c6f97d15",
+      "title": "三菱重工業(株)【7011】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01a0RZRWNtbVg5UWhTQl9OcV9PWFRiR2h2dGptenF3SXBjby1JSjBvcS1uN2paUjctd3dKX0cxcHpTdTFrVlRTTE5kd0tCMnJDTkE?oc=5",
+      "summary": "三菱重工業(株)【7011】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "重工・防衛 Google News",
+      "category": "stocks",
+      "importance": "high",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "803e3e93d6cb841a",
+      "title": "(株)ＩＮＰＥＸ【1605】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLdk1fSGhab0p6WjBFXzRzaG0yRTNEbk9wQUZraWVLaUpOSnM3NGlSbWo3Wkp4RjVLbkQxWUV2TVpZN21ZLW5qdm0xbGY3N2FGblE?oc=5",
+      "summary": "(株)ＩＮＰＥＸ【1605】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "1d0f26eb93763b72",
+      "title": "川崎重工業(株)【7012】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DOFFTTDA2X29SUU1ubTlidmFHR3RmeFRzSWRyLTk0R3RmTTVQRUgybFN0aWZpTkY0MWV4UjVGX0VIUGVlOFZIY2x4ZEF4SFhhUlE?oc=5",
+      "summary": "川崎重工業(株)【7012】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "1a92555d278369c5",
+      "title": "(株)ＩＮＰＥＸ【1605】：掲示板 - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kZm84OWJfYXJiZDZXU1F3alYzLTZua3RZcGhvbUdFVldLRnVJMjV1V1hNVHctVWxqSHQtS2hXVHZXbkhuUU1CTi1DdVBXV040clVHWi05N08tdw?oc=5",
+      "summary": "(株)ＩＮＰＥＸ【1605】：掲示板 Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "f624df03c9e5213c",
+      "title": "三菱重工業(株)【7011】：掲示板 - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03cDRMM2RrZnB1Yk1uTzlKSS1nV3llejU0TEUtN24ya0RfakZRb3lWVkIwSklzNzBROXkxdjJWcmFIalJlOGZCVVdSUWFnT1RzeHBTZzFZTS1ZZw?oc=5",
+      "summary": "三菱重工業(株)【7011】：掲示板 Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-30T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "4b179728327c86ce",
+      "title": "(株)ＩＨＩ【7013】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MWUya2ZRT1dVREhyWk8wWTh5WjVYUzdmU214Q1RNMGQ3VUZBUHFxS3FUWWMzLXlaWjBSSkdiVUE1cVFIcE1xWXhjU1lUdGRrOXZLYTVFUlg1QzlRX0JV?oc=5",
+      "summary": "(株)ＩＨＩ【7013】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-30T06:53:05+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "9d5cc500e9a98367",
@@ -73,7 +164,19 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-29T10:55:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "6139424027f270a2",
+      "title": "INPEX(1605)の株価は今後どうなる？配当・将来性と上がらない理由を解説 - 日本投資機構株式会社",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56MEVwN2I4Z1psdlZNOHBSdjRPZEpoemgwX0FWRGJiM1VSSEdVc1ZtTmo5UmhPY19CVF91VHNsb1NsYmtIM25kTGdWVjlEb3Y5RGdzSFdTNngxdw?oc=5",
+      "summary": "INPEX(1605)の株価は今後どうなる？配当・将来性と上がらない理由を解説 日本投資機構株式会社",
+      "source": "日本投資機構株式会社",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-29T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "e1e8c2f3d44af69a",
@@ -81,11 +184,35 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xX2RvVWlTVVB1Y3dGS3otcExqZ2RqTFZBM1VQRnlWRmZmNml3TkFwRWkxRk4xeGh3WnNRaDJGcXNmRkpfS3c5bmxTdUM3bE9jbjBWSjgyMlI5Zw?oc=5",
       "summary": "川崎重工(7012)の株価、今後の焦点は航空宇宙の下期利益580億円 日本投資機構株式会社",
       "source": "日本投資機構株式会社",
-      "feed_name": "重工・防衛 Google News",
-      "category": "stocks",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
       "importance": "high",
       "published_at": "2026-12-29T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "a816e81a02230417",
+      "title": "【三菱重工】センカン・プンゴルLRTに新車両8編成を追加受注、合計33編成へ！全自動無人運転（AGT）を採用 - 旅とおでかけ 鉄道チャンネル",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hbXBTVUxqRm1Nck93NHhSUmpYTnZ5UDR6T3BZWTYzRFo3azZONS12Sktqb2F0Q1hCdjRWdjQ1SkJzWGYwYzh5VWd6RlM?oc=5",
+      "summary": "【三菱重工】センカン・プンゴルLRTに新車両8編成を追加受注、合計33編成へ！全自動無人運転（AGT）を採用 旅とおでかけ 鉄道チャンネル",
+      "source": "旅とおでかけ 鉄道チャンネル",
+      "feed_name": "重工・防衛 Google News",
+      "category": "jobs",
+      "importance": "high",
+      "published_at": "2026-12-29T00:00:49+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "774a412478353f82",
+      "title": "【12月28日が権利付き最終日】INPEXの株価は3月に4900円台→足元は3300円台。1株56円の期末配当予想と2026年の値動きを振り返る(LIMO) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZzI5bW1JMm9rX211a3NQa3Z1dVhuaGdQcGdJeGxDMl9xTzJjZUJVTHhZZUhwaGpzN3ZJWjducVl0SGxLeldoQmpsRkZwVlZTVlQtMkVfNU1pWXp3SzBCSEkzMU1SUVdmdHNacVN2eXd1TjdSWXByVTNwUU9GUnp2cS1fZ0pLTHc?oc=5",
+      "summary": "【12月28日が権利付き最終日】INPEXの株価は3月に4900円台→足元は3300円台。1株56円の期末配当予想と2026年の値動きを振り返る(LIMO) Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-26T04:55:38+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "01ef8d3b37d92022",
@@ -97,7 +224,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-24T15:42:36+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "0b10128862e6ee58",
@@ -109,7 +236,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-24T11:35:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "5668a5269d02d153",
@@ -121,7 +248,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-24T09:25:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "7773196396042521",
@@ -133,7 +260,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-24T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "6f99b662397ea6d6",
@@ -145,7 +272,19 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-23T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "c4c417491e7bff00",
+      "title": "【27年の重工業界】三菱重工・川崎重工・IHIの発電用ガスタービンは「AIバブルが崩壊した場合」にどんな影響を受けるか - ダイヤモンド・オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZRHBQMHktT09mVkVieEdVSEk1aHdxam5KZEVaYVd4WlRGMHh0QTI4VndFQlBNaW1nbkRMWHV1VVhuUEtSUjFLVkprbkM?oc=5",
+      "summary": "【27年の重工業界】三菱重工・川崎重工・IHIの発電用ガスタービンは「AIバブルが崩壊した場合」にどんな影響を受けるか ダイヤモンド・オンライン",
+      "source": "ダイヤモンド・オンライン",
+      "feed_name": "重工・防衛 Google News",
+      "category": "energy",
+      "importance": "high",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "a611ea31175f920a",
@@ -157,7 +296,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "2776186db03b93d2",
+      "title": "AIで効率的にごみ発電 川崎重工､姫路市で建設･運営受注 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TNHJjb3JYcFV4UDZiSW55QzVlVFpCNkVwdlF5azRTeHh1YTV4N0g1enIxY2VFQ0ZkallwZnRqZ2V1ZXg5ZWstbFJCQnpTc1AzWkp4MDFhcEJQdnpRcm9pc29DaExfeDBVeWppZmNicG9QYlBzN2RJ?oc=5",
+      "summary": "AIで効率的にごみ発電 川崎重工､姫路市で建設･運営受注 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "aca7a1047f6279ec",
@@ -169,7 +320,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T06:51:31+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "190b4bac19e1de32",
@@ -181,7 +332,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T06:02:32+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "30a0609f8edb7efe",
@@ -193,7 +344,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T05:24:17+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "018b07259220dfa4",
@@ -205,7 +356,7 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-23T02:16:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "a9309f9ff3b39e3b",
@@ -217,7 +368,19 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-23T02:00:02+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "64fb364dc4b94c71",
+      "title": "千代田化工建設－底堅い 田中貴金属グループからEPC業務を受注(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcVZDR2Jua1FYZEwyalZsNWVkSmxPWFJqLW0tNnZDbjJMUFRJbmRSQl9FLXZjZ2ZHNU9mVUlRcWZmQTA3cUctNnJNdjd3SFRkbThjQ0xNazRINk9pdVRnaTZ4ZG1BQjZOZHJoQV9KX3FhVkV1dFkyTHJsLXVNamhnRmZlWWJGRWM?oc=5",
+      "summary": "千代田化工建設－底堅い 田中貴金属グループからEPC業務を受注(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-23T01:59:03+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "8f0c57b94d2f9b56",
@@ -229,7 +392,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T01:00:03+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "bc054cad66791868",
+      "title": "貴金属リサイクル事業の拡大に向けたEPC（設計・調達・建設）業務を受注 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTTTM3UUQyb2tydkp2UmNjcUdOcks3N005OGl2UTB4M3pqY3pUbm1ncXlYOHlIbEs1Tk5HTG1PN054Q0hNS25jX2lUa2lqSTNIbU15c05ZOHZXNmdoTHBMdjVyc1hhZnVud1BZ?oc=5",
+      "summary": "貴金属リサイクル事業の拡大に向けたEPC（設計・調達・建設）業務を受注 PR TIMES",
+      "source": "PR TIMES",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-23T01:00:03+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "e07db99aa6f089ce",
@@ -241,7 +416,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-23T00:18:01+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "4e6cc93bd1aa9d0c",
+      "title": "TISI講演： データで判断する経営へ ～IHI様航空宇宙事業が進めた、経営管理基盤の再構築～ - Wolters Kluwer",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeW9GcE5KWDREY2g1ZXdMNWQwVkx2SXp0NVJVMENBVURfVkZUY05kbDV6T2NoWU1fVkZxMy1TNE1NM0NzWmt1MFpGYXo3NGNCT1hCaGpaaWQ3TERWMDN0MUFGMEtLYS1Pc3dSb0k5RXdVUk96eFRYeDV3V1Rrc1cxeGFzZTI3eEhEUkY5MHFRak5qUHNMSFl1Tk8tcmhucVduWUdLTmFTUzhCVnNZQWd1WkU3NVl2RmtsZlFOUWhaYVFiOFRfQ0Q3NVRpWUVhSmVzMHZfaWZTeTZSMEE?oc=5",
+      "summary": "TISI講演： データで判断する経営へ ～IHI様航空宇宙事業が進めた、経営管理基盤の再構築～ Wolters Kluwer",
+      "source": "Wolters Kluwer",
+      "feed_name": "重工・防衛 Google News",
+      "category": "news",
+      "importance": "high",
+      "published_at": "2026-12-22T16:10:50+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "1e512bcfd760ded3",
@@ -253,7 +440,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-22T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "4b5789cc0cffa96d",
+      "title": "水島クラスターにおけるCO2液化・一時貯蔵設備設計業務の受注について - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mOW9JQlUtaEVtcTFJM2JQSmhEQ2VfQnVVNWkzaEtDRlotWi1uWTNlUGxyR2xxa1FfRTVLR0IwTUQ0TndSOFY0eWVfeDYxbHhyR0VWUVNtdk1wbnMxS0Y5cFdHZmJ2Y2NxcGl3?oc=5",
+      "summary": "水島クラスターにおけるCO2液化・一時貯蔵設備設計業務の受注について PR TIMES",
+      "source": "PR TIMES",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "84f3ce4c19b481f3",
@@ -265,7 +464,19 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-22T04:10:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "7735989e3be32e1d",
+      "title": "千代田化工建設、水島CCSの液化・貯蔵設備設計を受注 年343万トン出荷の国内最大規模 ｜Seizo Trend - ビジネス+IT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fSWVpUUNTVzRkTnJyRXBSWXlRQXRmOUxETmtaQVFTUm1Gbk1qOWpXSWZGWXEzMkJTRFVRM2FZZjdhWFZzZjFXVFZEelo1Z2M?oc=5",
+      "summary": "千代田化工建設、水島CCSの液化・貯蔵設備設計を受注 年343万トン出荷の国内最大規模 ｜Seizo Trend ビジネス+IT",
+      "source": "ビジネス+IT",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-22T02:55:29+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "7583b18528c0f005",
@@ -277,7 +488,19 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-21T23:00:12+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "9440d2c731315576",
+      "title": "Cisco、AI DefenseにMythosを採用 共同顧客のNECに聞く、AI対策が「ルール作り」で止まる日本企業の壁 - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNnVhUVh2aVZVTWo2ME9Id0xUWTRXWHlKbWhmMC1pNjk3ZFZpRVc4SDJ6SzJiTlY5UmRxeG9QODQwbWNSVHY3S19rQ1VuMmdCVWw4Y3VfUHd5UkNIcHFYY190UVZNZjJIaU40YzAzaldfdVB0?oc=5",
+      "summary": "Cisco、AI DefenseにMythosを採用 共同顧客のNECに聞く、AI対策が「ルール作り」で止まる日本企業の壁 ITmedia",
+      "source": "ITmedia",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
+      "importance": "med",
+      "published_at": "2026-12-21T22:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "9932777f0638d108",
@@ -289,19 +512,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-21T20:00:20+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "a11c93ef0eb90700",
-      "title": "【比較】防衛需要で脚光浴びる「SAR衛星」、NEC・QPS・IHIら国内4社の異なる稼ぎ方 ｜Seizo Trend - ビジネス+IT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsZUd3V1FuVmx2WnlQSmlXOXhtbDlnYmNNaHhTU2YxLUpPV2JwbHdyOHVidjJuRXVEbHZIWFFHZU1WeEw1cFg2T0pjWUtpa0U?oc=5",
-      "summary": "【比較】防衛需要で脚光浴びる「SAR衛星」、NEC・QPS・IHIら国内4社の異なる稼ぎ方 ｜Seizo Trend ビジネス+IT",
-      "source": "ビジネス+IT",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "6301101259cb35db",
@@ -313,7 +524,19 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "a11c93ef0eb90700",
+      "title": "【比較】防衛需要で脚光浴びる「SAR衛星」、NEC・QPS・IHIら国内4社の異なる稼ぎ方 ｜Seizo Trend - ビジネス+IT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsZUd3V1FuVmx2WnlQSmlXOXhtbDlnYmNNaHhTU2YxLUpPV2JwbHdyOHVidjJuRXVEbHZIWFFHZU1WeEw1cFg2T0pjWUtpa0U?oc=5",
+      "summary": "【比較】防衛需要で脚光浴びる「SAR衛星」、NEC・QPS・IHIら国内4社の異なる稼ぎ方 ｜Seizo Trend ビジネス+IT",
+      "source": "ビジネス+IT",
+      "feed_name": "重工・防衛 Google News",
+      "category": "news",
+      "importance": "high",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "98461dec395acf91",
@@ -325,7 +548,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "dd2fe6e83d104713",
@@ -337,7 +560,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "5dc51e9302676b51",
@@ -349,7 +572,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-21T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "b615a60b13cbf45b",
+      "title": "川崎重工（7012）の株価掲示板が荒れる理由とは？最新の業績予想と配当・上方修正の行方をプロが分析 - abvmucet25.co.in",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyNlFLbUpKN3J4dndZU1ZWaXhCM1NUZGtoNFJSdTNmLXBIRC1ZT0VncU5xYkcxSFhpZzFhZkt5c3NvWWVBQ1RGVWUyT29FdG9IeFJGR2d2cnpmSnVlWVpqajQySTg2QTRwOGhPZk5pME5QcXJxbHNweVR3?oc=5",
+      "summary": "川崎重工（7012）の株価掲示板が荒れる理由とは？最新の業績予想と配当・上方修正の行方をプロが分析 abvmucet25.co.in",
+      "source": "abvmucet25.co.in",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "cdbee30b7df05f03",
@@ -361,7 +596,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-21T06:47:36+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "2dac98cfef6be710",
@@ -373,19 +608,19 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-21T05:08:01+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
-      "id": "6dab57fab12544f3",
-      "title": "【比較】防衛需要で脚光浴びる「SAR衛星」、NEC・QPS・IHIら国内4社の異なる稼ぎ方 (ビジネス＋IT) - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGRJbS1CWUViQXd0YzE3Y2ZNZUVDUGgzY3RVUzAzM1NlNUhBbm15UmwxOC05dTB4WTU4bC1TTW9sbG5MU0FjX1JKYzhjN0hJNHdTVGEzUVV1dDZNdmZtdVhIWV9IVVJzeGFEXzN4SDYwMi1LZDM2eXJqRVQtQTg4RzdNWGg0d09rWGZ0czVB?oc=5",
-      "summary": "【比較】防衛需要で脚光浴びる「SAR衛星」、NEC・QPS・IHIら国内4社の異なる稼ぎ方 (ビジネス＋IT) Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
+      "id": "b13ef6a5ead8e877",
+      "title": "三菱重工など防衛関連株が高い､政府が｢安保関連3文書｣改定 - 四季報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HTGNTbWk2TXgwYVFZc0oyTzJmZ1RMS3U5eGRGUzVZMXp1Z3JSQXVFb09DSHFyVE12a19OYndGc0xqbkItWnZaWGNDYk5VUFhEYzZtT2tQNA?oc=5",
+      "summary": "三菱重工など防衛関連株が高い､政府が｢安保関連3文書｣改定 四季報オンライン",
+      "source": "四季報オンライン",
       "feed_name": "重工・防衛 Google News",
       "category": "news",
       "importance": "high",
-      "published_at": "2026-12-20T22:58:48+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "published_at": "2026-12-21T02:14:09+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "7500b7cadb7ba51a",
@@ -397,7 +632,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-18T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "67a4ccfd89f71236",
@@ -409,7 +644,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-18T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "5a5e4ddfa04a3e34",
@@ -421,7 +656,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-18T03:34:03+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "50b74b8e8b647cb8",
@@ -433,7 +668,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-12-17T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "a2845e1d8116de71",
@@ -445,7 +680,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-17T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "9c1e6b569b233be7",
@@ -457,7 +692,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-17T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "da7ac56dbd194e6e",
@@ -469,19 +704,19 @@
       "category": "stocks",
       "importance": "high",
       "published_at": "2026-12-17T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
-      "id": "65296340173d6b77",
-      "title": "NECとCloudbase、国産クラウドセキュリティプラットフォームの提供開始 | 日本電気株式会社のプレスリリース - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hWmtJcXV6bURwd09OaURXVmZpZDBRYkxKNFdUWjhUUm0zSFBEYmxsOGZkbmoyU0RxMUJ1TnRZTE5rVjdzWkpsZDk0YzNqdDlIaGhyZWZzVG0zWU5GOGtJOHc2cENkQUF5XzNj?oc=5",
-      "summary": "NECとCloudbase、国産クラウドセキュリティプラットフォームの提供開始 | 日本電気株式会社のプレスリリース PR TIMES",
-      "source": "PR TIMES",
-      "feed_name": "重工・防衛 Google News",
-      "category": "press",
+      "id": "fb74a242e80bd022",
+      "title": "受注業者に金型など無償で保管させる 三菱重工に公取が勧告 - TVer",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqanF2dXJEV1AtWnhaUWdqRjZlb2lRQjU1Z2VQaFN3UndqTVYySFd2RmRNR3dBcW11LUV4SW0xT1BzUm1BYnd5S3Z2aw?oc=5",
+      "summary": "受注業者に金型など無償で保管させる 三菱重工に公取が勧告 TVer",
+      "source": "TVer",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
       "importance": "high",
-      "published_at": "2026-12-17T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "published_at": "2026-12-17T06:24:55+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "f4ee7104cb3ca045",
@@ -493,7 +728,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "8dd04c2af44a9b20",
@@ -505,7 +740,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "6957cddbbd759414",
@@ -517,7 +752,31 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-12-16T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "79f4577c9be74e41",
+      "title": "復活に転じた千代田化工・太田社長「交渉に甘さ、『悪い案件取らぬ』を徹底」 - 日経ビジネス電子版",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IUm9Jd3Fqc25ib3hvRE5YSGxnd1ZPbWJINnVjdVhMMV9EQ0JpNFgyTW9NMG5TMlBfalVOVjJRYlBCbHlHczJmeTNSaWwybDFsUFBTUTZkMG92X1cxd2ZJNHFCcjgxM0k?oc=5",
+      "summary": "復活に転じた千代田化工・太田社長「交渉に甘さ、『悪い案件取らぬ』を徹底」 日経ビジネス電子版",
+      "source": "日経ビジネス電子版",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "c9a05aefc5ce9770",
+      "title": "三菱重工が受注、最新鋭ガスタービンの性能…出力最大115万5000kW級見込む発電設備の中核担う (ニュースイッチ) - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2NNSXhqRU1EOU51aERydS1YMWdsaEpDeGRwX0xMNWdPRTFJVkkxTjB2VVFlZ1FHMXgwaGZTTmxzZXNQZzI5RHBkZEZ1N1FJZ0t0WTdhSUhGQV81N1VuejNSOVJ2MFZuSnVtWkpNZGJQcXhYbzVtMXRZdDU3MlRJbU4yNHJHcjR2eTlseUZR?oc=5",
+      "summary": "三菱重工が受注、最新鋭ガスタービンの性能…出力最大115万5000kW級見込む発電設備の中核担う (ニュースイッチ) Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-16T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "288b36cfab9bbb21",
@@ -529,7 +788,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "61fb18cf47deb5d4",
@@ -541,19 +800,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
-    },
-    {
-      "id": "886f56e80c5587c9",
-      "title": "NEC、防衛関連技術をデュアルユース活用し海中の藻場計測を実施・Jブルークレジット認証を取得 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51cUNud1lYLVE5N05PYVNaaGlmcG05N3RVb3JOcFFJOXNBOExuUlFyTlhmRld2M2pfV2hudjIxRnVUbzUzMEdUb3pINTVWOXY0RUJEZndSNmh4bWpLNGVySGVvZERTeGQ0aTJ2Qw?oc=5",
-      "summary": "NEC、防衛関連技術をデュアルユース活用し海中の藻場計測を実施・Jブルークレジット認証を取得 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "15a65385de71b6bc",
@@ -565,7 +812,19 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "886f56e80c5587c9",
+      "title": "NEC、防衛関連技術をデュアルユース活用し海中の藻場計測を実施・Jブルークレジット認証を取得 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51cUNud1lYLVE5N05PYVNaaGlmcG05N3RVb3JOcFFJOXNBOExuUlFyTlhmRld2M2pfV2hudjIxRnVUbzUzMEdUb3pINTVWOXY0RUJEZndSNmh4bWpLNGVySGVvZERTeGQ0aTJ2Qw?oc=5",
+      "summary": "NEC、防衛関連技術をデュアルユース活用し海中の藻場計測を実施・Jブルークレジット認証を取得 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "重工・防衛 Google News",
+      "category": "news",
+      "importance": "high",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "70689a29dc704505",
@@ -577,7 +836,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "70affc9e90ff1090",
@@ -589,7 +848,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "6c9a85d0a07478b7",
@@ -601,7 +860,43 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-15T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "9011249368a9a078",
+      "title": "千代田化工、受注優先やめリスク管理 三菱商事が「川上から川下戦略」伝授 - 日経ビジネス電子版",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GNDNTUFVDcktxYmRjTE9RYWhseUFHRU1oa0ZRY2VweC00Q09KQm1EZmVsdlB1N1dMRzJWcHJsb0cyT1R1bW1Rdk0tTFpwNWxkZVRNWFhBaEpZY2hTOVR5bXZCZEtSbFE?oc=5",
+      "summary": "千代田化工、受注優先やめリスク管理 三菱商事が「川上から川下戦略」伝授 日経ビジネス電子版",
+      "source": "日経ビジネス電子版",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "b232755f8dba95aa",
+      "title": "三菱重工－野村が目標株価引き下げ 防衛受注を上方修正、再評価を見込み推奨 - Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FZmNCMmdIZXF3cGNGVVRkNF9YOXJrSWtFWUZvZzlCbGM2c1R3bVpJVklRRTROeWw0VjY3Y05FMzk1Z3diVFFCaFJZb3ZtUWhlZ1c1MzBUMkZxdXhm?oc=5",
+      "summary": "三菱重工－野村が目標株価引き下げ 防衛受注を上方修正、再評価を見込み推奨 Moomoo",
+      "source": "Moomoo",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "36bca609dd4fb9a5",
+      "title": "三菱重工、ベトナムでガスタービン連続受注 発電所向け - 日刊工業新聞",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yaW9FOEM3TGJHd2Y0M3BPc2g3WlVicjdoTlcySkh4SUZrb0pGWGFLLXVvTklXVEtBNmRRdHZtaFhnSU9ONlczVjBRejRCRVFzVmxVOGw5Wmo?oc=5",
+      "summary": "三菱重工、ベトナムでガスタービン連続受注 発電所向け 日刊工業新聞",
+      "source": "日刊工業新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "5acc8167a9a727ee",
@@ -613,7 +908,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-14T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "62a2a0de73623d94",
@@ -625,19 +920,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "395ba56ec4bfc91e",
-      "title": "［新連載］千代田化工、2149億円巨額赤字から7年 脱「緩慢」経営で最高益 - 日経ビジネス電子版",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nLVNEWkpqR25ObjJxWVNOeFVRQlRkdmVYZ2VWTFl0bV9aNDJHNEtfdmx0SEZWdmNESklXZjc2WHI4RVl4bkpVeFRjaVJNaVhUaVZNUDNzblZYcGZ1dW9mY2lCNlBFMWs?oc=5",
-      "summary": "［新連載］千代田化工、2149億円巨額赤字から7年 脱「緩慢」経営で最高益 日経ビジネス電子版",
-      "source": "日経ビジネス電子版",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-12-14T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "3fbbc4677e105ddc",
@@ -649,7 +932,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-14T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "395ba56ec4bfc91e",
+      "title": "［新連載］千代田化工、2149億円巨額赤字から7年 脱「緩慢」経営で最高益 - 日経ビジネス電子版",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nLVNEWkpqR25ObjJxWVNOeFVRQlRkdmVYZ2VWTFl0bV9aNDJHNEtfdmx0SEZWdmNESklXZjc2WHI4RVl4bkpVeFRjaVJNaVhUaVZNUDNzblZYcGZ1dW9mY2lCNlBFMWs?oc=5",
+      "summary": "［新連載］千代田化工、2149億円巨額赤字から7年 脱「緩慢」経営で最高益 日経ビジネス電子版",
+      "source": "日経ビジネス電子版",
+      "feed_name": "エネルギー・中東 Google News",
+      "category": "energy",
+      "importance": "high",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "15a0d106a8fd2078",
@@ -661,7 +956,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-13T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "1c1fb68f5e8b09bc",
@@ -673,7 +968,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-11T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "2d8d43f3792eba5d",
@@ -685,7 +980,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-11T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "ad6353538fbe9b5d",
@@ -697,7 +992,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-12-11T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "2ecc03ae970a552d",
@@ -709,7 +1004,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-10T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "c20e5a582b770ad1",
@@ -721,7 +1016,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-10T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "82190547cc589b8b",
@@ -733,19 +1028,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
-    },
-    {
-      "id": "3ac5006fafdbd895",
-      "title": "三菱電機が防衛装備品の新工場を公開 ミサイル探知レーダーなど生産で来年1月に稼働へ 兵庫・尼崎市（読売テレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HOVlhM1VhY1I4WjZRRWxkVzZiXzl5QlI2cldsa0xRSElHUjJwVjl1ak5neHRhZVlLSXB5QUd2dWNtZC1TcWdPUkh4SnF0dWpIaXAzcjZoUERxd2lBYUtZOFJhWnBjZm9NWVhQT3FoLWQ5VjhnT0JoanZuZ1VURUE?oc=5",
-      "summary": "三菱電機が防衛装備品の新工場を公開 ミサイル探知レーダーなど生産で来年1月に稼働へ 兵庫・尼崎市（読売テレビ） Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "feed_name": "重工・防衛 Google News",
-      "category": "intl",
-      "importance": "high",
-      "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "1e27e120a1b6934f",
@@ -757,7 +1040,19 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "3ac5006fafdbd895",
+      "title": "三菱電機が防衛装備品の新工場を公開 ミサイル探知レーダーなど生産で来年1月に稼働へ 兵庫・尼崎市（読売テレビ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HOVlhM1VhY1I4WjZRRWxkVzZiXzl5QlI2cldsa0xRSElHUjJwVjl1ak5neHRhZVlLSXB5QUd2dWNtZC1TcWdPUkh4SnF0dWpIaXAzcjZoUERxd2lBYUtZOFJhWnBjZm9NWVhQT3FoLWQ5VjhnT0JoanZuZ1VURUE?oc=5",
+      "summary": "三菱電機が防衛装備品の新工場を公開 ミサイル探知レーダーなど生産で来年1月に稼働へ 兵庫・尼崎市（読売テレビ） Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "feed_name": "重工・防衛 Google News",
+      "category": "intl",
+      "importance": "high",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "342fc8a31a0261b8",
@@ -769,7 +1064,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "ce5e1b917fdbacdc",
@@ -781,7 +1076,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "1d515db373156499",
@@ -793,7 +1088,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "2294cde26e9b6874",
@@ -805,7 +1100,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "dc418170412b12a2",
@@ -817,7 +1112,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "fa5d5423eefb0181",
+      "title": "日揮、ＥＮＥＯＳからＳＡＦ製造設備を受注 「効率的運用に貢献」 - カナロコ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXNnUtX2lCTWR0ZmplMDhneS0xQVktZ2l5d2U5UmM4a3hQUVFRWFNoMUk5YVMxRUZuRTNKYUo1bTNLZ2VfX2FieXNJa3lwQzdlWXlpakwyMFVpQ19CV3ExZE5KWE1FSUhL?oc=5",
+      "summary": "日揮、ＥＮＥＯＳからＳＡＦ製造設備を受注 「効率的運用に貢献」 カナロコ",
+      "source": "カナロコ",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "ecc781d8f7ce8e02",
@@ -829,7 +1136,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-12-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "68c3d303ffeed2de",
@@ -841,7 +1148,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-08T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "8a9cd20bccfa8d8e",
@@ -853,7 +1160,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "a8ec5332c641c3fc",
@@ -865,7 +1172,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "07617f7d2ad7a651",
@@ -877,7 +1184,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-07T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "30804358d3ce212d",
+      "title": "三菱重工系プライメタルズ、ビンメタル向け鉄鋼生産ライン受注［経済］ - VIETJOベトナムニュース",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VWGlYZmc0MGExUmgyUk5PRkhXX3owaUladzk3Snk2RVl2M3NMSW1RVTRaczdOT0VDN2dWSFVNVy1PNmZxOEYxUWJTOHlTV3ZYNnp5RndONGlRLWtBNkFzUGRYbU0?oc=5",
+      "summary": "三菱重工系プライメタルズ、ビンメタル向け鉄鋼生産ライン受注［経済］ VIETJOベトナムニュース",
+      "source": "VIETJOベトナムニュース",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "32dceb8845c9bbc5",
@@ -889,7 +1208,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-04T09:34:06+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "f4db4834317fc6ec",
@@ -901,7 +1220,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "63815757c64a1cd9",
@@ -913,7 +1232,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-04T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "69ba68ebbbd03c25",
+      "title": "ENEOS社向けSAF製造設備建設プロジェクトを受注 - PR TIMES",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MX3llUENxSGZRLUZFUTJuaGdUY1ZfdEVVc1RHZ3d3VEtFQUc0WmhGMkszdTRSUWNpekxnSzNCTGRPNldTWC1aVXl1VHpEb19IRWRIMXFEaWlOM0xzcTZUSWJ3YTZNbWh6eWpr?oc=5",
+      "summary": "ENEOS社向けSAF製造設備建設プロジェクトを受注 PR TIMES",
+      "source": "PR TIMES",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "9a5609455c7bb745",
@@ -925,7 +1256,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-04T06:27:37+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "84bb951beee25139",
@@ -937,19 +1268,19 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "189cd40df73bba97",
-      "title": "NEC、気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定 - NEC",
+      "title": "気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定 - NEC",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84YlRXYTBCaTRuNkMwYzdHcTc4dW5ldlVjUnBOc3g0TC1IallDSWNaVlZMNFBXVDBES243bXgyc0dWT3NvZEhZckxjXzl0aFRMN2Fnd3M5ZTdWQjB1bnc?oc=5",
-      "summary": "NEC、気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定 NEC",
+      "summary": "気候変動や水セキュリティに関する先進的な取り組みによりCDPから最高評価「Aリスト」企業に8年連続選定 NEC",
       "source": "NEC",
       "feed_name": "重工・防衛 Google News",
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "89dab66483872cb9",
@@ -961,7 +1292,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "3f49a565fceca41c",
@@ -973,7 +1304,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-02T21:04:53+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "b0435efaa143adc9",
@@ -985,7 +1316,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "e360bfdfbffa06b9",
@@ -997,7 +1328,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-02T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "c9050d5bcec5294e",
@@ -1009,7 +1340,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-12-01T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "44aff904d0340cb9",
@@ -1021,7 +1352,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-12-01T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "bcdf9deef50256d4",
@@ -1033,7 +1364,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-30T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "a1ffbac5b401658d",
@@ -1041,11 +1372,11 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MTXRjZWYzQ1ZHSl9EQ05iR1hrbEZad01lV3V3d1VTYXh4Y1VvUHdlU09aNnBIVGx0Q0pBTmYtQmMyM0JpM0lDWi1fTGJkeWluVHhfMUZyWm41WWVYc1E?oc=5",
       "summary": "ブルー水素・アンモニア製造実証試験に当社の二酸化炭素回収技術「HiPACT®」が採用 日揮ホールディングス株式会社",
       "source": "日揮ホールディングス株式会社",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
+      "feed_name": "採用・インターン Google News",
+      "category": "jobs",
       "importance": "high",
       "published_at": "2026-11-30T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "c8c2ce62efd90434",
@@ -1057,7 +1388,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "9be278091aeecdb7",
@@ -1069,7 +1400,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "1ca5cbf9c13ab965",
@@ -1081,7 +1412,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-28T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "e2d9e59e4d9f1bc1",
@@ -1093,7 +1424,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "b9ae51091befced2",
@@ -1105,7 +1436,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "31e55911ff9d3e2b",
@@ -1117,7 +1448,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-27T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "5b1d3ff16ed81703",
@@ -1129,7 +1460,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-26T09:32:36+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "1bc674a84e44ae2e",
@@ -1141,7 +1472,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "21b9a5ad4410e6c7",
@@ -1153,7 +1484,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "b5842aa9f30a7537",
@@ -1165,7 +1496,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "c841ccb693315973",
@@ -1177,7 +1508,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "f074a07dd1c64b2b",
@@ -1189,7 +1520,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "2718c644f96ed703",
@@ -1201,7 +1532,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "5f32f245f855e74a",
@@ -1213,7 +1544,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "e5d071c5df622e64",
@@ -1225,7 +1556,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "9f2fdc4aa5cfebb1",
@@ -1237,7 +1568,7 @@
       "category": "jobs",
       "importance": "high",
       "published_at": "2026-11-26T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "adc6e4df52458577",
@@ -1249,7 +1580,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-26T05:54:16+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "82d9b2347bfe2da0",
@@ -1261,7 +1592,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-26T05:54:11+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "7286f791461339f1",
@@ -1273,7 +1604,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-26T05:54:10+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "ceb3940a2535b2eb",
@@ -1285,7 +1616,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "9f50806102cb4ecb",
@@ -1297,7 +1628,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "363557b5d31599a1",
@@ -1309,7 +1640,7 @@
       "category": "intl",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "5d7625513ed6fe66",
@@ -1321,7 +1652,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "de65bcf217b7b67a",
@@ -1333,7 +1664,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "dd2dfa4b80471b8a",
@@ -1345,7 +1676,7 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-25T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "828e30165522b050",
@@ -1357,7 +1688,7 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-24T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "8f95f2d89a3c7db9",
@@ -1369,7 +1700,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-24T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "46fdeeffdd6a1b57",
@@ -1381,7 +1712,19 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-20T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
+    },
+    {
+      "id": "4c4a7500ab040180",
+      "title": "三菱重工、ベトナム南部のＧＴ２台受注／ＪＡＣ形、効率最高水準 – - 電気新聞ウェブサイト",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZTktwdG5MZm9lb1FNTUpLdVNobWc1UjBCdlk1UDdjRUR0Z0lBQndiVmN6MnNJTmtlSDdSOFAyc1JKNUo5SWdjTlVueF9WamtlWGxKNVZFVQ?oc=5",
+      "summary": "三菱重工、ベトナム南部のＧＴ２台受注／ＪＡＣ形、効率最高水準 – 電気新聞ウェブサイト",
+      "source": "電気新聞ウェブサイト",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-19T21:01:17+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "9dc09f63757dac9e",
@@ -1393,7 +1736,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-19T16:16:09+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "0cece01e3e3c9abb",
@@ -1405,7 +1748,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-19T14:18:16+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "68f1f8ba9f9795f2",
@@ -1417,7 +1760,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-19T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "80f791fd76c2d155",
@@ -1429,7 +1772,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-19T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "d74d097defd94250",
@@ -1441,7 +1784,7 @@
       "category": "jobs",
       "importance": "high",
       "published_at": "2026-11-19T06:25:04+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "66b6dedfe69635f2",
@@ -1453,7 +1796,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-18T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "df8b8d388d15a479",
@@ -1465,7 +1808,7 @@
       "category": "jobs",
       "importance": "high",
       "published_at": "2026-11-18T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "0b811828d4ca93bd",
@@ -1477,7 +1820,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-16T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "9bb353642de1da4a",
@@ -1489,7 +1832,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-15T08:47:14+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "903f26ed62799c4b",
@@ -1501,7 +1844,19 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-14T23:02:12+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
+    },
+    {
+      "id": "3bc6e6e50e166d1c",
+      "title": "【配当利回りは3.09％】INPEXの年間配当金は今期112円の予想、11月の第3四半期決算では純利益の通期予想を5,500億円に上方修正(LIMO) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX0hZZWxwWWlsTjJkSTF0WjlvLVRGNnZfeW9iR3ktTnFuZGZXTEhnQVVpa1Fra2ZhX0t5VjdwdDV2TjVxS3NLbmpDRmFZc3hVTnJrTnhPMlJpSWlTa1NSX2tNdjktNFRpUW1ESjE0QzJ5Q2NTNFVUelIxRUMwamwxYlF2X2pEdVk?oc=5",
+      "summary": "【配当利回りは3.09％】INPEXの年間配当金は今期112円の予想、11月の第3四半期決算では純利益の通期予想を5,500億円に上方修正(LIMO) Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-14T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "cf5acbbc47f5e8b8",
@@ -1513,31 +1868,19 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-14T01:04:52+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
-      "id": "776b89794eb2fd52",
-      "title": "川崎重工、防衛事業売上を8000億円規模へ上方修正 - 朝雲デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PSFVxeXJmamRyU05uNjlCNmgwTmJmMnlKYTBXMU1QNTA4a1BJMGRlVlB4Z2ZXSzJVXy1sUXpDQmdoZmU3LWM0RzVFZ21lOHJyVHZTXw?oc=5",
-      "summary": "川崎重工、防衛事業売上を8000億円規模へ上方修正 朝雲デジタル",
-      "source": "朝雲デジタル",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
+      "id": "ada03f59e17304ab",
+      "title": "決算プラス・インパクト銘柄 【東証プライム】寄付 … ＩＮＰＥＸ、パンパシＨＤ、三井住友トラ (11月12日発表分)(株探ニュース) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONzVKMngzeXYwaW5fSE85M3lIM2RzbjI0bk9YSDhXRUl2Q3czSXdqNWRDeG1GdmtraDB1VnpyYjIxbW1FQXJBM1M0YUFXQnVvT09hTk1xNUppalk0MDJuOGRPQkV4TGtpZU9NOFVqUUw0OTkzbnBaRFVLYUV0UURfdU9NWldHbXc?oc=5",
+      "summary": "決算プラス・インパクト銘柄 【東証プライム】寄付 … ＩＮＰＥＸ、パンパシＨＤ、三井住友トラ (11月12日発表分)(株探ニュース) Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
       "importance": "high",
       "published_at": "2026-11-13T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
-    },
-    {
-      "id": "3a9162cc7bea496d",
-      "title": "サイバーセキュリティダッシュボードによる包括的なセキュリティ経営の実現 : 企業情報 - NEC",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeXY2SnN2RHpfaVUzeEdJN0hsYmRBWVZxd04tQkJneUdsS3puT1dNclpqMG1hSG45S3RQcG14bDJkaElXVVlWc0FOa3h0cGxMMWxEcDJzM05hUEJ0REhEN01vSlpvYV9ENzgydWZXb0lzMEJIUWFQVV9nc0VXZFc2bjVUWQ?oc=5",
-      "summary": "サイバーセキュリティダッシュボードによる包括的なセキュリティ経営の実現 : 企業情報 NEC",
-      "source": "NEC",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-11-13T07:41:12+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "b0051ad3cb6fc337",
@@ -1549,7 +1892,67 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "d459d0b2956ce98a",
+      "title": "ＩＮＰＥＸ[1605]：2026年12月期 第３四半期決算短信〔ＩＦＲＳ〕（連結） 2026年11月12日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rcGJDVTQ3VWdnYjgxYWJOQ1dxbVR6RWNKZDhHZi1QSEpyaWoxNEI2VXphMzNhNzZGYnQ5NDIxeGpBWGJoSHVsQlIwTVR1WXpkQWN0WHJtZEUyT3c5V2ktQkZSNURBRXEzMWc?oc=5",
+      "summary": "ＩＮＰＥＸ[1605]：2026年12月期 第３四半期決算短信〔ＩＦＲＳ〕（連結） 2026年11月12日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "4140da4d02b8a986",
+      "title": "決算:INPEX純利益40％増に上振れ 26年12月期、法人税負担減で - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15Q1dNbGN6ZlFIcEM2d0JJcUJvbFJjSXJ6YkhoMHFfckU5ZWZOQkVrajVrNXF4M3ZYS3NXSXU0ZnVoQm1XYjFoN2s2Q3Q1XzJLa09oS2phYVpyYWI2d2l4cWxlemV1TUswQmE3UQ?oc=5",
+      "summary": "決算:INPEX純利益40％増に上振れ 26年12月期、法人税負担減で 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "ff6c7144d743a880",
+      "title": "ＩＮＰＥＸ、今期最終を8％上方修正・最高益予想を上乗せ - 株探",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQM0t0aG44N2JLaUxwVHFfR05MYzA0bnpZOUZiZ2xaMmFRWXItZmxjQ0c3V1VPRmhLNE9lTXphZUdjN1hUYVFpa0FROGx1WlYxanc?oc=5",
+      "summary": "ＩＮＰＥＸ、今期最終を8％上方修正・最高益予想を上乗せ 株探",
+      "source": "株探",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "fe77767e623e4000",
+      "title": "本日の決算発表予定 … ＩＮＰＥＸ、ＰｏｗｅｒＸ、東洋エンジなど 434社 (11月12日) - 株探",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MRVdZbnhxM1FyR2VoSENKR01zaG1jTC1adElURGFMQzNQQUNfN04wdHFLdzNGMzZSTHlaelBCeUxPZFkxTi1hZUluV1JCVWJocFVvY2p1LXlZV2YtNUluSg?oc=5",
+      "summary": "本日の決算発表予定 … ＩＮＰＥＸ、ＰｏｗｅｒＸ、東洋エンジなど 434社 (11月12日) 株探",
+      "source": "株探",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "acabbae529486fd3",
+      "title": "ＩＮＰＥＸ[1605]：2026年12月期 第3四半期決算補足説明資料 2026年11月12日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xaWE3SUZ3VE9GMTdsd3RlQ0ZPYUk3S2szM3ZXc2gySGVZSG54cWs0cUpjUFVfY3BFd040RHA5djRBaDAwQnMwVEZQMTNNZjhld0ZYaWc4clcwSElXY2FUenlMbjhYRURoN0E?oc=5",
+      "summary": "ＩＮＰＥＸ[1605]：2026年12月期 第3四半期決算補足説明資料 2026年11月12日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "dbf8e1e6371bf930",
@@ -1561,7 +1964,31 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-12T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
+    },
+    {
+      "id": "234bcc47ca2f3cb8",
+      "title": "明日の決算発表予定 ＩＮＰＥＸ、ＰｏｗｅｒＸなど434社 (11月11日) - 株探",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sV0hyV21zU0lWZ3VOeHVKa0l5U3c5aVNiOE9zNUFnd09mLUg3UVZLZ0RPdjdCUkNvaUpTU3g3RTc1cVozb191b25nSlhpdnNhRWk1cHpNNXU1MWlwR2RXaQ?oc=5",
+      "summary": "明日の決算発表予定 ＩＮＰＥＸ、ＰｏｗｅｒＸなど434社 (11月11日) 株探",
+      "source": "株探",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "bfe5c131527bec9c",
+      "title": "日揮ＨＤ、今期経常を24％上方修正 - 株探",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSd1JjSVdhV0dMTzlqUXV4cktRTDlVUjRscUFiN2lyLThOeS11bVBzUXpkZzNFeURNX1VQN1RLVEhQaDJXeUIwTzFrSnowSnZsUnc?oc=5",
+      "summary": "日揮ＨＤ、今期経常を24％上方修正 株探",
+      "source": "株探",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "2ae9b060bf581ab9",
@@ -1573,7 +2000,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-11T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "48f2ce604058d5dd",
@@ -1585,7 +2012,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-10T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "7e2dbd0417ab8865",
@@ -1597,7 +2024,19 @@
       "category": "press",
       "importance": "high",
       "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "2436d26444f1bbe6",
+      "title": "日経平均終値1340円高 三菱重工「3本柱」がつないだ業績期待の買い - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lZm81NTRJUU5hZFpkWlZnMXJ2QW5MX3Z5X1U2bHAtNzRqdW0yNEloem9nWWxKc1hMdlFYdkp4NThIX19Rd0F1a2JuczVVYmNNOUpRUENRT2RFTHVWMHZFa0czczZGRk9aZ2lpag?oc=5",
+      "summary": "日経平均終値1340円高 三菱重工「3本柱」がつないだ業績期待の買い 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "d299af876e5bce58",
@@ -1609,7 +2048,19 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-09T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
+    },
+    {
+      "id": "32961def2bb94b3b",
+      "title": "【Mitsubishi Heavy Industries FY2026 Q2 決算説明会】三菱重工、中間利益77%増の2,032億円で過去最高を更新 通期見通しを上方修正し、自己株3,000億円取得を決議 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0Y1NGUXRGNzBOVHNpbmllT1FTRzlkWmxwNjZlTFd0MWEzemZWSlVmbHNxejIyTGJKZEkzd3V4WUlQUjI0dFRpZUxEc0VTRHZid2JRZXdVNkotUU1vbmVN?oc=5",
+      "summary": "【Mitsubishi Heavy Industries FY2026 Q2 決算説明会】三菱重工、中間利益77%増の2,032億円で過去最高を更新 通期見通しを上方修正し、自己株3,000億円取得を決議 BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-08T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "dc8109641fa7faba",
@@ -1621,7 +2072,7 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-06T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
     },
     {
       "id": "27458c8a1131adec",
@@ -1633,7 +2084,31 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-06T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "64bf16f69031eb85",
+      "title": "決算:三菱重工が自社株買い3000億円 27年3月期の純利益32％増に上振れ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3LUhYMzlHR3FyajhlSnJrRFJaVE13V3VIUGE0a21JdWhtMkVSbVhvR0U4MEtNcTVMU2ZQZ1M5cUctS3I0enBHcDNIUWpvQTJIR1BQR1ZjWDNfc19mX05jT180enViZ1U1NEJrcg?oc=5",
+      "summary": "決算:三菱重工が自社株買い3000億円 27年3月期の純利益32％増に上振れ 日本経済新聞",
+      "source": "日本経済新聞",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "39241cadd9b03208",
+      "title": "◎〔決算〕三菱重工、今期業績予想を上方修正 - 時事通信ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04TXc4bkxPb0xoeHgzcFlTNFFYQlZ1ZWN0enJrdWdSUnBZTVZBNXVKLTdHeG9ERmlpd0NOWVVpb3VHN1Q0bWZqZTAxeDJrQU9JZjFnZQ?oc=5",
+      "summary": "◎〔決算〕三菱重工、今期業績予想を上方修正 時事通信ニュース",
+      "source": "時事通信ニュース",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "d953aac5966eaf8a",
@@ -1645,7 +2120,31 @@
       "category": "news",
       "importance": "high",
       "published_at": "2026-11-05T23:33:42+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "fetched_at": "2027-01-01T17:49:37+00:00"
+    },
+    {
+      "id": "7da80c9235dbe071",
+      "title": "決算プラス・インパクト銘柄 【東証プライム】引け後 … ＩＨＩ、三菱商、伊藤忠 (11月4日発表分)(株探ニュース) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaW01MkZpTWY3RG1aSzJWMHVkbVNTcEREbGVrWDBfOVJpQXg4NkNOaVhxaG1PR0RGVmVCN3JEY1A5WVgwRF8wb3NCYnoyTUM2Z0RYU3RMSTlwdU5pSFloNUVqTGZOTThhX0J5OGREYVA1bU9fQmZUZ1Y5SDd1XzJtV29neEs0SUk?oc=5",
+      "summary": "決算プラス・インパクト銘柄 【東証プライム】引け後 … ＩＨＩ、三菱商、伊藤忠 (11月4日発表分)(株探ニュース) Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
+    },
+    {
+      "id": "587bcc3cfce58037",
+      "title": "決算プラス・インパクト銘柄 【東証プライム】寄付 … ＩＨＩ、三菱商、伊藤忠 (11月4日発表分)(株探ニュース) - Yahoo!ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTV84aldDMmRVWXhWN284UFB1QnM2eTVMbk1XRGVuVXBDNFVkWUNIR3VQQW1xbHpUY0dkVGxCMjlnbVBkUlpPWkxFclJBTVJTNDNtNnQ4YWt6ZXh3M0ZBQTd3cjM4UkJkUW03MW1nSDlNUUFDRnNnUXlqV05YemdmSzdhUnduQ2M?oc=5",
+      "summary": "決算プラス・インパクト銘柄 【東証プライム】寄付 … ＩＨＩ、三菱商、伊藤忠 (11月4日発表分)(株探ニュース) Yahoo!ファイナンス",
+      "source": "Yahoo!ファイナンス",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
+      "importance": "high",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
       "id": "b0ec899a5d1f78db",
@@ -1657,7 +2156,7 @@
       "category": "jobs",
       "importance": "med",
       "published_at": "2026-11-05T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "fetched_at": "2027-01-01T17:49:41+00:00"
     },
     {
       "id": "a2257d08dc15e17c",
@@ -1669,7 +2168,7 @@
       "category": "ir",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
       "id": "4fa1494db954d31a",
@@ -1681,535 +2180,31 @@
       "category": "energy",
       "importance": "high",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
+      "fetched_at": "2027-01-01T17:49:38+00:00"
     },
     {
-      "id": "30a531c4fdf551b2",
-      "title": "IHI、ポーランドで原子炉格納容器を受注 米原発ウエスチングハウスから - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zZ1BZbVNDSkR0Wmhkcmp1Qk95VVNMVHJqQmNUOHFwNG96Z2FLSVhTbFFDUW83R1l3NzEwbEMxU3BXOTNNRDVrb25aMFg0c0R2eUl4OHJSRGR1dzkxMjZHMkFUaDlPcWJOMW41dw?oc=5",
-      "summary": "IHI、ポーランドで原子炉格納容器を受注 米原発ウエスチングハウスから 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "重工・防衛 Google News",
-      "category": "press",
+      "id": "e899d0be39cab7ae",
+      "title": "本日の決算発表予定 … ＩＨＩ、三菱商、ＮＴＴなど 77社 (11月4日) - 株探",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Na3hpcGdIX216V2M5R2FKVHlyamsxcXlGR3ZVaVpVcjBRN2Nlc3Z6alBCRGdwR2ZjOUFvNFFQT2lmV1dfX3ZkUFdGV1YtMWNCa3RQaUc0SjFyTVRtTXRDag?oc=5",
+      "summary": "本日の決算発表予定 … ＩＨＩ、三菱商、ＮＴＴなど 77社 (11月4日) 株探",
+      "source": "株探",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
       "importance": "high",
-      "published_at": "2026-11-02T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     },
     {
-      "id": "c0cd00c4c2eb133b",
-      "title": "三菱商事のLNG事業が、エネルギー安定供給を支える - Mitsubishi Corporation",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uTExyZ1RtMVljdEd5STVvYVRiRHZTV1VuUE1lel9vVUFobC1rVUV6UlZQNkUtSmx2ZVRuaEZaWUU1R1pMRk52dkQzQWgzOXFLWXlUcl96cTZtLVp5dFpDeXg5VUluclliZHdhelVveERKSjZL?oc=5",
-      "summary": "三菱商事のLNG事業が、エネルギー安定供給を支える Mitsubishi Corporation",
-      "source": "Mitsubishi Corporation",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
+      "id": "8b25384fc63c1845",
+      "title": "ＩＨＩ、今期最終を8％上方修正・最高益予想を上乗せ、配当も2円増額 - 株探",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52MklPUW4xSzI5ckJadTZ5M3Zqa3VHMnJiY3hGTm5TVGdyVjktbTNFZ2gtT1Uzc1ZiSXAyWHJGTktkVUVvN0s4NzFjZVpGQVQwUmc?oc=5",
+      "summary": "ＩＨＩ、今期最終を8％上方修正・最高益予想を上乗せ、配当も2円増額 株探",
+      "source": "株探",
+      "feed_name": "IR・決算・受注 Google News",
+      "category": "ir",
       "importance": "high",
-      "published_at": "2026-11-02T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "e35308861c442918",
-      "title": "三菱商事がLNGカナダを米ファンドに一部売却 2500億円、資本効率化 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPeXNGUXZ4NUNxc29EN1l2eml4eXlzeWdoV29EQmFWMk5JdEtDVlRoWlEyVlRJWjBHaEk1MUlrcW84QnhNOUJlNmtUWTRnRG04ZDluWHBWVDdXOUdiNWFlc0ltRGdRY3p6VVBYXw?oc=5",
-      "summary": "三菱商事がLNGカナダを米ファンドに一部売却 2500億円、資本効率化 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-11-02T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "77fcd7e431bd2e1a",
-      "title": "日本郵船・JERAなど7社、アンモニア燃料船で世界初の試み 脱炭素化に一石 - 日経ビジネス電子版",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkMjNEdGo0YjkzOEZ6WU5aMUFkLVFGblhnWHZOMklvYTI0RVJLcnBrUUc1RV9MM003QXNNYjV3NGIxdmJQQjVGdFM1TnFCcXY3b3RPQ1RYVWZGWTVheHBPLXN1bjlLd1gyQjRDaA?oc=5",
-      "summary": "日本郵船・JERAなど7社、アンモニア燃料船で世界初の試み 脱炭素化に一石 日経ビジネス電子版",
-      "source": "日経ビジネス電子版",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-11-02T08:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "00d098fbf34767a2",
-      "title": "フィジカルAI半導体、鍵は「低遅延と拡張性」 川崎重工が採用決めた国内新興 - 日経クロステック",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfTWtQZHF2Z2FIdjFrWlpVdGtTeXJfSGpBQU9UVE9QcTJvcFBPc0ZWcGc4OXdOSlpJZmRlRnhRQ0Z0RVZpN2dwX0wxdmVYZXNjamR5cHpLMHBhdzVCX2xIRWpuUXVid1E?oc=5",
-      "summary": "フィジカルAI半導体、鍵は「低遅延と拡張性」 川崎重工が採用決めた国内新興 日経クロステック",
-      "source": "日経クロステック",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-29T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "4cf61977a337c434",
-      "title": "JERA･川崎汽船･日本郵船等7社、アンモニア燃料自動車専用船4隻の建造･運航及びアンモニアバンカリング事業の商用化へ。（2026.10） - 株式会社グリーンプロダクション",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yNjZpZ0VXOG5MQjA1cndTcW5penF0ZThpLXZqVVJKUnZpeGhLWUpfazlhcHI0Q08tU2NYQjhDZU85WGQxNkFrMDVVejdBVU5jZVQwdk14SQ?oc=5",
-      "summary": "JERA･川崎汽船･日本郵船等7社、アンモニア燃料自動車専用船4隻の建造･運航及びアンモニアバンカリング事業の商用化へ。（2026.10） 株式会社グリーンプロダクション",
-      "source": "株式会社グリーンプロダクション",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "0db912316429e792",
-      "title": "日本郵船、川崎汽船、JERAなど7社 アンモニア燃料自動車船4隻を建造へ - 月刊「事業構想」オンライン",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMkRIa3JMUnB1aEIwSVMyNmljMXBSUGNGSkZBWmwtSVU4aUt6eDVGbFVManFtYU5lRXI4ZFhlNGhWSmVqZ1JYUzNPVjhkS3pKQzdpbEtidmw4dFB3UmZ6Uk94UnIxM3Fwbk50VTZPNTI5NzUzQ3czTmNneldyMHM0RERfZFRfZw?oc=5",
-      "summary": "日本郵船、川崎汽船、JERAなど7社 アンモニア燃料自動車船4隻を建造へ 月刊「事業構想」オンライン",
-      "source": "月刊「事業構想」オンライン",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "b5effedce498f1e0",
-      "title": "日本郵船やJERAなど7社、アンモニア燃料自動車専用船の建造・運航で連携 - LOGI-BIZ online",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nMDIwWEhCZFBaaDdNZ004V2xVWnZVbHRpTndRTmhfX3FPNjV3ZnYwb0c4YktVSi02cjc4ZnJnVHd5djdxcHprMFZrZw?oc=5",
-      "summary": "日本郵船やJERAなど7社、アンモニア燃料自動車専用船の建造・運航で連携 LOGI-BIZ online",
-      "source": "LOGI-BIZ online",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "0762cbb73395a0b7",
-      "title": "3年目の「日揮ピープルデー」、人事部員が一番輝く日に（2ページ目） | Human Capital Online（ヒューマンキャピタル・オンライン） - 日経BP",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYkx6UHlhZmpvMS1zZDV2V3pVaEdycXpJWEw5bTZLVU9SSDMzck1SaFVmWF90MTVoQVRPcnJPU0pZZjdWNzRBSktLdUQ1YnlKX20wZVJLTUpUaVRPZnZEQ0VGWFMwdlFPMXVhRWVJaGdWLXJlTDZEMU5wazhrSG44VnpR?oc=5",
-      "summary": "3年目の「日揮ピープルデー」、人事部員が一番輝く日に（2ページ目） | Human Capital Online（ヒューマンキャピタル・オンライン） 日経BP",
-      "source": "日経BP",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "ac19c7b654ff966f",
-      "title": "ＪＥＲＡ、造船会社ら／アンモニア燃料供給網構築・船建造へ連携 - 日刊建設工業新聞",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12OXY5QXRtNTUxcEozaFd2c0VSdmdieEJGT3NGNHkwNzVBTkZZN04zMTJtQm1BMTFtRVp0T3JPcWJIUng2aS1V?oc=5",
-      "summary": "ＪＥＲＡ、造船会社ら／アンモニア燃料供給網構築・船建造へ連携 日刊建設工業新聞",
-      "source": "日刊建設工業新聞",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T21:05:42+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "18d09c58d22c8a66",
-      "title": "日本郵船やJERAなど7社、アンモニア船活用で連携 30年に車運搬船 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ocVpwWk9hSjhpRjFINjhsMmF3cktXak42ZkZ4VEFVRW5KdUhfVXFOdDhjSnV2TnhZbVBka2QyVm5Kd2hUR2hOMy1FcklsOXVuTksyWnhQbVhBbVp3TG5qb1hmSC1oYnFhdk1BUQ?oc=5",
-      "summary": "日本郵船やJERAなど7社、アンモニア船活用で連携 30年に車運搬船 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "f3c30285cef75cbb",
-      "title": "日本郵船・JERAなど7社／アンモニア燃料船4隻建造、商用供給網を構築 - 物流ニュースのLNEWS",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2akRwMVU5emN5N0Rpc3pBVWVjUU9SUW5kcGZ0Nmk3SU95MXRJZWZOWFVBTjFTZG9BQUV1aFdRSThhRjRSOC0tdEVfLTZfZ3U4LWlUZQ?oc=5",
-      "summary": "日本郵船・JERAなど7社／アンモニア燃料船4隻建造、商用供給網を構築 物流ニュースのLNEWS",
-      "source": "物流ニュースのLNEWS",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "26e8a848f473410a",
-      "title": "アンモニア燃料自動車専用船4隻の建造・運航およびアンモニアバンカリング事業の商用化について - 日本郵船株式会社",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXZ1Y4QWtVeGJiMkFydnBsYkNSOWlxX2ZUNTZIandBT2FtbFg3dkI2Qm1PYTNlQk9qekpnLVVwQjdqdi12ZkpvTDRxRW9zTlhpRmxyYzEycE1Cdw?oc=5",
-      "summary": "アンモニア燃料自動車専用船4隻の建造・運航およびアンモニアバンカリング事業の商用化について 日本郵船株式会社",
-      "source": "日本郵船株式会社",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "06d11dbb9ab76b2e",
-      "title": "アンモニア船普及へ日本連合 日本郵船、ＪＥＲＡなど７社：時事ドットコム - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1famdRSFlrdUNBVUZOZVlSVzNHNzg3RVVXOUx0VFY0S2I4Vm92SkRBMHhwcUgzU3VycTVxT1l5bE5ua1pfcWVYNTBiVDBhTEV3R0o0MUNTclViTDlCTTFvYVNXVQ?oc=5",
-      "summary": "アンモニア船普及へ日本連合 日本郵船、ＪＥＲＡなど７社：時事ドットコム 時事ドットコム",
-      "source": "時事ドットコム",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-27T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "ec416f4f73cd3f69",
-      "title": "INPEX、新潟県柏崎市でアンモニア製造・供給開始 三菱ガス化学に - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rNDVYbVk5azM0SkozcW9xaVprZUpwNmdJOExUa2VTZkZFZk9CSnlLR1hSOXQ5SVZnV096M0dVaGZjblFKckpvdkhRanJXUUZmT0lBZ1IwRU5PUjJMZmlJaU5qM2lkUWJtM0tBSg?oc=5",
-      "summary": "INPEX、新潟県柏崎市でアンモニア製造・供給開始 三菱ガス化学に 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-26T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "c525aa11d74b1945",
-      "title": "INPEX、ブルー水素・アンモニア製造・利用一貫実証試験「柏崎水素パーク」でのアンモニア製造及び三菱ガス化学へ供給開始（2026.10） - 株式会社グリーンプロダクション",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lSHNRQjB2T05LTWlQd0FLTW9FRWdySml3LW5lUWtTLTE3UE9MR3ZEMTZtY19ZSzQwajNtbDJ1Q0VMT0NmZG8xNVN6NHJKUW1xQzh1Y3ZZdw?oc=5",
-      "summary": "INPEX、ブルー水素・アンモニア製造・利用一貫実証試験「柏崎水素パーク」でのアンモニア製造及び三菱ガス化学へ供給開始（2026.10） 株式会社グリーンプロダクション",
-      "source": "株式会社グリーンプロダクション",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-24T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "5b82eba3ac447ef1",
-      "title": "つばめBHB、商用規模の実証アンモニア合成プラントがINPEX柏崎の一貫実証でアンモニアを生産、三菱ガス化学へ供給を開始 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1THBGelNLUEZocTl1U2FsMlFqTnYxTTJxa3Q3TDdjaWNnSnVYQUsyc0ZNUm42Nm5fMlhid1R2V1hqcmt5cWQ4Tjh2d1BIUVVGU1M1V3E4V2NHY3FXT3Nnc3JqYUFObUpRMGdN?oc=5",
-      "summary": "つばめBHB、商用規模の実証アンモニア合成プラントがINPEX柏崎の一貫実証でアンモニアを生産、三菱ガス化学へ供給を開始 PR TIMES",
-      "source": "PR TIMES",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "press",
-      "importance": "high",
-      "published_at": "2026-10-23T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "58c7c3e7c1254ccc",
-      "title": "アンモニア燃料の車運搬船を建造 日本郵船やJERAなど - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WSXRxZVh1dTBscnN0SGhRNHhBUzNBSWpjcDJ6c2lDX3dXV3dKRkRjVVN5OFRSOWhWeTU4MHhYUVNGdld1M1FHX2pKa0txc3diemlvSGtEcndzNU5OakQwbmtsZTFoREJleEV2LUhDb2pycnlvaUY0?oc=5",
-      "summary": "アンモニア燃料の車運搬船を建造 日本郵船やJERAなど 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-21T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "541c75521990ba3b",
-      "title": "日本郵船やJERAなど7社、アンモニア船普及へ連携 車運搬船を建造 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96OGtDazVVRXBGUlBiSmVOVngwald1U2U0RHF6LWJkSmRhRU1fUHEyamU5YzJFa19pTzhmTWhKRE5xMEd6UGFpc3FDRHVtVWF3R3d3TzNfTmpIcUFKVDhfQ0hjblYwTVIzZGkwcg?oc=5",
-      "summary": "日本郵船やJERAなど7社、アンモニア船普及へ連携 車運搬船を建造 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-20T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "6135946d651a3009",
-      "title": "ケーブルメディアワイワイ、加入者管理システムをクラウド化。NECネッツエスアイの「CS-DCBEE」とBBIXの「OCX」を採用 - 電波タイムズ",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rQUZ1RDRlYnRQU1ZMeDlCbUJWWTB2X1NuRWFDOUt0VC1QMWlxR0Jyd0VGX2JXUmpQeF9RSUlEQzdibjJSTVZpa0Q4TGs1MjV0Y3p3?oc=5",
-      "summary": "ケーブルメディアワイワイ、加入者管理システムをクラウド化。NECネッツエスアイの「CS-DCBEE」とBBIXの「OCX」を採用 電波タイムズ",
-      "source": "電波タイムズ",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-20T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "4ea523b36415408b",
-      "title": "トップメッセージ : 企業情報 | NEC Learning & Career - NEC",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00b09Rekd0ZzlGV2FDV2ZuWlNnejhGTFA2VnNFV3dvdEVBX0FPMXRnNFBzcWlUdzRmd2h2Vk4wSzJaWUo0YjR2cGNnZnN6YTEtWXlkMEVjYkRWRUdaVTNFallHOVJhOEE1SzEyYW1n?oc=5",
-      "summary": "トップメッセージ : 企業情報 | NEC Learning & Career NEC",
-      "source": "NEC",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-15T12:03:30+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "3f09fe6ecb949d9b",
-      "title": "「辞めても次がある」は過去の話？ 三菱電機・クボタも新卒減 マネジャーが青ざめる職場の3つの異変（横山信弘） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkM3bEpYYmNYWXkxUVhGb0dfX1gxenRxTFljTlhHOF9TOTlfRTU4U04yU2cwb0MzMkg1WllvNktNeThITHRUSHF5TjdTUVd6VE9PZHY5NVg0X1NsVTJseXhBbDJqYnd6ejh2Z2JtcnI5MHdpeEl0SzZMTUJoSDlBcDNlTHRuZ3N0?oc=5",
-      "summary": "「辞めても次がある」は過去の話？ 三菱電機・クボタも新卒減 マネジャーが青ざめる職場の3つの異変（横山信弘） - エキスパート Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "9b73df634ba520ae",
-      "title": "NEC、高専女子学生向けセキュリティイベント「2026 K-SEC CAMP FOR GIRLS」を開催 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85YmhMU1B3VmxLVDZRTUdnN1NCTEoyWVNMM2UyNWEyLWdLaFA0TzAzNFdjSXozcWNQTl9rTjNHV0hId04yQ1N2U0lFQ0pVd1hnQWE5cGFERFh4SGo0X2ItaS1VdFR5QmFleTlZ?oc=5",
-      "summary": "NEC、高専女子学生向けセキュリティイベント「2026 K-SEC CAMP FOR GIRLS」を開催 PR TIMES",
-      "source": "PR TIMES",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "99471bc22c897775",
-      "title": "豪州ウィートストーンLNGプロジェクト関連会社の株式追加取得について - 株式会社JERA",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CUHFtY21yTjI0d3BxSUhnZnNLVzVIa1U0ZkVkVHNORVJJTTZuVmJ2bmo1VG1aYWtJdVZndnB6NmtUYWh1bHplcy04MFlIdEhHd1FPVUxDNzloQW1IZkxZUFFncw?oc=5",
-      "summary": "豪州ウィートストーンLNGプロジェクト関連会社の株式追加取得について 株式会社JERA",
-      "source": "株式会社JERA",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-14T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "b0515e0d9bf22c46",
-      "title": "豪州ウィートストーンLNGプロジェクト関連会社株式の株式会社JERAへの譲渡について - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NVlV4TFk2Mkduek03azNvRHpVQVVoX0ZtS3p1eGJCNll3V01GT29KZ2RXRVRIZ0g1YlNrWjJ0Rm1jNTNrRWo5OUJvZVZQcmJGZzl3eTRuUld6ZThIaW5GZHhxbEdEckhRekp3?oc=5",
-      "summary": "豪州ウィートストーンLNGプロジェクト関連会社株式の株式会社JERAへの譲渡について PR TIMES",
-      "source": "PR TIMES",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-14T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "4d4eeabc15d1bd36",
-      "title": "NECネクサソリューションズ、承認ワークフロー「EXPLANNER/FLII」の画面を刷新 - IT Leaders",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mX1FqTU9CQ2NYU2YtSGdpMXNJZHI3akplWDZaRmplbFJvX1dLU0FmN0hxZWZiQzVnWVp3NXJkZTBVMmx0OUlydnFTeEpRUmdHaTRJ?oc=5",
-      "summary": "NECネクサソリューションズ、承認ワークフロー「EXPLANNER/FLII」の画面を刷新 IT Leaders",
-      "source": "IT Leaders",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-14T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "1f4e6fcb96ef4c4a",
-      "title": "AI株の次は防衛株？ 「三菱重工」「NEC」など国策マネーが向かう注目5銘柄 - ニューズウィーク日本版",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NLWZpNlhDZU51NE83Q0NTZUd0VlFjNEJPQjU5U28zb0ppQjVGdGVPeGhRa1ZhVjl3bndtdFA5UzdUeHEtSC1wcmRwUk5SZHM4cEZ6R21iRzg0aWxmTjQtQ1RzVDRjVHM?oc=5",
-      "summary": "AI株の次は防衛株？ 「三菱重工」「NEC」など国策マネーが向かう注目5銘柄 ニューズウィーク日本版",
-      "source": "ニューズウィーク日本版",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-10-10T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
-    },
-    {
-      "id": "12174add9bae8548",
-      "title": "IHI、商用規模の液化水素基地に圧縮機採用 - LOGISTICS TODAY",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE41dWhEcHd1QkJrNHhIM1o0Tl9rOWNTQ3R1ZXdrTUlDUGlhMjM2S3RBMC05R0ZNUV91d2pUVWMtRkV5NjFfNklDQ2d3?oc=5",
-      "summary": "IHI、商用規模の液化水素基地に圧縮機採用 LOGISTICS TODAY",
-      "source": "LOGISTICS TODAY",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "high",
-      "published_at": "2026-10-09T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "8fedd03e16def9d5",
-      "title": "異形の「防衛企業」NECが磨く軍民両用策 初手はセキュリティー - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhenlmaUtWekN6SXdBcTY5VkVDNUF1Y2RsaU5jTDE3bnFiTUxoa0VCNFg3R05RR0NwYTlaQ3lpb2ZLbmhzZFY2WGlaV3MwSm45X1ZpYi0tMUlxMF8weFZVNkVjZ3pqOVdhNXRZbg?oc=5",
-      "summary": "異形の「防衛企業」NECが磨く軍民両用策 初手はセキュリティー 日本経済新聞",
-      "source": "日本経済新聞",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-10-08T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
-    },
-    {
-      "id": "9aa412a1ababb39f",
-      "title": "三菱重工、AGT車両受注 - ニュースイッチ by 日刊工業新聞社",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1OdWh0ZzdsM0xJalVCMVdFMEVTMUJYNWNXMTNPVDRFWkFCTDVLbk9jS1o2aGt5QmF1NVhZREViRGhhdw?oc=5",
-      "summary": "三菱重工、AGT車両受注 ニュースイッチ by 日刊工業新聞社",
-      "source": "ニュースイッチ by 日刊工業新聞社",
-      "feed_name": "重工・防衛 Google News",
-      "category": "press",
-      "importance": "high",
-      "published_at": "2026-10-08T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
-    },
-    {
-      "id": "6657bba79a7bf099",
-      "title": "LNGバンカリング船「かぐや」による船舶向けLNG燃料供給、累計200回達成～Ship to Ship方式による無事故運航を継続～ - 株式会社JERA",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kZHdnM2h4OGVVRnlCSzhvNFVDZEdQbEM1cWNUUE5rMGg2S3E0aW9Ya19KeEk4VmRvTl84M0JqWGlISlNyMVNZcW45ZHFPQ3R3Tk9Ibkx2SVhwQWU1?oc=5",
-      "summary": "LNGバンカリング船「かぐや」による船舶向けLNG燃料供給、累計200回達成～Ship to Ship方式による無事故運航を継続～ 株式会社JERA",
-      "source": "株式会社JERA",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-08T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "3bc78d80fdd2158f",
-      "title": "ＩＮＰＥＸのブルー水素実証、需要拡大見据え知見蓄積 – - 電気新聞ウェブサイト",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53ZVdzOEdOdU91MDFLM0Nka20wb3dXRFZmWnNqM210U3RSendLejcwaVpYQlhtaTVzd2dkYTBWN2JUUmtLNm5hYlA2aXNTM2lHVENFT3Z5VQ?oc=5",
-      "summary": "ＩＮＰＥＸのブルー水素実証、需要拡大見据え知見蓄積 – 電気新聞ウェブサイト",
-      "source": "電気新聞ウェブサイト",
-      "feed_name": "エネルギー・中東 Google News",
-      "category": "energy",
-      "importance": "high",
-      "published_at": "2026-10-07T21:05:19+00:00",
-      "fetched_at": "2027-01-01T09:01:21+00:00"
-    },
-    {
-      "id": "f52cb71e35dbad72",
-      "title": "「LH₂ BOG圧縮機」が川崎LH₂ターミナル向けに採用 - 株式会社IHI",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHAwQklCTWJpQmgzOVA4aDJJNFp1OTNWNG8zYVNBYTE3bHhMX0ViM183QU9iY3F5MGs3MWtCMnFmb0tyNExkcnhZOHFoZjZBQXlBOC1JYk5UcUd2WGllM0hrQTZUanZPaEhnSmNKRGZnaTczV21mcFA4eDlGeHhFeVdSYUlvcFBf?oc=5",
-      "summary": "「LH₂ BOG圧縮機」が川崎LH₂ターミナル向けに採用 株式会社IHI",
-      "source": "株式会社IHI",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-07T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "5aa369b69adf3c5d",
-      "title": "ディコーディングエックスの対話型音声AI「DEN.Ai」、NECネクサソリューションズの新サービスに採用 - PR TIMES",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ER3FNbllVVkJYM2tiMU1HamRNQVB2TXI3OGdFVXlCVWV3Xy1iMUpTdUVra0ktVTZQVjJLTkFESmZ4SDhsekFnR2lfemt2QUpoRjFyaHZyejViRXdvTVEzM0ptTkprQkxDQjhZ?oc=5",
-      "summary": "ディコーディングエックスの対話型音声AI「DEN.Ai」、NECネクサソリューションズの新サービスに採用 PR TIMES",
-      "source": "PR TIMES",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-07T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "947a7662a61e0729",
-      "title": "川崎重工、2030年代半ばに防衛事業1兆円超目指す 2030年度最大8000億円、AI・無人機に注力（高橋浩祐） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGw5eEJhTk1xVmZKWk1sc2hDc01MYmhCV2stYTBmWGpXS3VoSW82WGhhckNhYWZHUWFDZ1lxWE5FN2pxN3dEQlo5V3Y5ZFBvaFF0OG9TSEpsZVZ1Vm5OZ0pHMXlySVhIOTZ6dTdPZlk2cGZkWnhQSWVSRHROMXJobnRUaHJlRUh6?oc=5",
-      "summary": "川崎重工、2030年代半ばに防衛事業1兆円超目指す 2030年度最大8000億円、AI・無人機に注力（高橋浩祐） - エキスパート Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-10-06T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
-    },
-    {
-      "id": "08cb95f18638776d",
-      "title": "川崎重工、防衛事業の売上収益上振れへ 半導体用ロボットの生産能力倍増 | ロイター - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OT0hZX1cyRWluUFNjMnFTSEJwZDFsdGFKUTUtNTJYZUlBZlJnbTN5TjlNbTZ4ZEVsTllVT1FsVkp1ZWZkUFhYYzNjaGk4TnlHUHdkN0FGd1JHbkRpMjVTNEpwOTZvN3ZCc2xPZDNubllyVkUyaWRsLVpwTlhjUQ?oc=5",
-      "summary": "川崎重工、防衛事業の売上収益上振れへ 半導体用ロボットの生産能力倍増 | ロイター Reuters",
-      "source": "Reuters",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-10-05T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
-    },
-    {
-      "id": "cd53e9760dfb39c8",
-      "title": "次世代サイバーセキュリティサービス「CyIOC」を強化し、新たな法制度への対応支援とグローバル運用体制を拡充 - NEC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RUkctY1dWSmVUTXJTU3NrNldzWU1MYl9NYVc4ekxjUWRmM3VxTFh6MlVIeXNkNlJZSW9pc1NabEx1YkFkMkpXalN1TlJ6Q0RDOXplV253SDJxcGNLSEE?oc=5",
-      "summary": "次世代サイバーセキュリティサービス「CyIOC」を強化し、新たな法制度への対応支援とグローバル運用体制を拡充 NEC",
-      "source": "NEC",
-      "feed_name": "重工・防衛 Google News",
-      "category": "news",
-      "importance": "high",
-      "published_at": "2026-10-05T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:19+00:00"
-    },
-    {
-      "id": "7e8ff76b1502dd07",
-      "title": "宇宙の仕事を知ることで広がる未来。─ 女子中高生がNECで学んだ多様なキャリア : 記事紹介 - NEC",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NZ0t6d01uWGVUNFRNQUwzMTh4cElSQ0lWZUtIa2lQMVZPNmxicVZ0U0s1NVVTYTZ2M05Vb2ZubVlmWnA2b2F5VDNSc0FYd21fNmd4OHNtZnFpWTZG?oc=5",
-      "summary": "宇宙の仕事を知ることで広がる未来。─ 女子中高生がNECで学んだ多様なキャリア : 記事紹介 NEC",
-      "source": "NEC",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-01T19:37:01+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "77dc6310b4774030",
-      "title": "キャリア採用活動方針 : 採用情報 - NEC",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14V2p4eV83MWtKdlc4UHJtT2hSVVZSd3U2dTZmY2NDTTRqcVFaVWdsUkdMQkhGVkhtenR0MGxhcnFrV05HTW5DU1dDT0xNRjJINUNmSTNrRXNuZjR2MFNza0I3RXlHOXA2NHFadjk4QXd5MnM?oc=5",
-      "summary": "キャリア採用活動方針 : 採用情報 NEC",
-      "source": "NEC",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-01T15:04:01+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "acab39c7152438f1",
-      "title": "機器開発＆品質保証 ～キャリアを活かす～ （座談会） - NEC",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ucy13dDFkb2U5RldzcWR0eFNXVVItYm9UUDRaYmVPVjNoOHZKZzNFcnJycHpReWZzRFpqZUxDNGNxUG5SQVBDQ3FRUlZJMGlwZHRSRmdaYzZqaV9kX1Rqcmhla3QzdlV2ekZGYUhzUQ?oc=5",
-      "summary": "機器開発＆品質保証 ～キャリアを活かす～ （座談会） NEC",
-      "source": "NEC",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-01T11:10:53+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "c93617163d422c59",
-      "title": "人事・総務 ～社員のキャリア自律をサポート～ - NEC",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00WUN4cnNEWFNSOWhBaXI5bTlhbmRNYWNXT2RiRDNlZUR5a1FJUWtLOGFWMXNCc1FrbGV6c0o0RHlyWnpCX3BEY1RzZmZZQ2JTT3g4cExDdnZtaVk5cElIMjI3cWJobm4tbUZWYzV3UQ?oc=5",
-      "summary": "人事・総務 ～社員のキャリア自律をサポート～ NEC",
-      "source": "NEC",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-01T07:54:37+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "e8e38bd6f3c93892",
-      "title": "障がい者雇用を、採用から定着・育成まで支える「NECグループ障がい者雇用相談センター」を開設 - NEC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CbUhXNV9aRDNubFBZQVBoZVZUTi05cWk2bFloNXFGbUdVSUIwVWduVnR4MmthRGg0TVlUYTRQb3ZVbTNCejR6bm1YSmZaMXprVXEwY1dJejFYa2duMEE?oc=5",
-      "summary": "障がい者雇用を、採用から定着・育成まで支える「NECグループ障がい者雇用相談センター」を開設 NEC",
-      "source": "NEC",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-01T07:00:00+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "1d76a2e0f7c04e29",
-      "title": "NECグループの目指す未来と強み - NEC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82Nmw3RlJIaUJ2dF9qWHdwUk5yNk9GRXhIMmttUy1JNHJnWHljeTUxclR3dWhWUHdGSnNPUUhtQ1p1V2ZDT1hOUTZaSzJ2NkxPMldUcm9KVER2eTA?oc=5",
-      "summary": "NECグループの目指す未来と強み NEC",
-      "source": "NEC",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-01T01:57:34+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
-    },
-    {
-      "id": "79ade73c04188a02",
-      "title": "キャリア自律を育む組織・仕組みづくりとは？ ～研究成果と実践事例から考える管理職と企業内キャリア支援の役割～ - パーソル総合研究所",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnWWR3OGVEaU9JM3ZaWWszNS1xSll6TzBwdG9neHY2Yk1tVzlUaW9ndmFuSDR0WWNtQ1A1VHNicWtYTW1QeTVfVG55RGx6VG1ndVBzeW8yaVV5eWhGY3M2TkQ2bzZrcnlLY2kwTjZSN1J0WmVSbTBaeXhpY00?oc=5",
-      "summary": "キャリア自律を育む組織・仕組みづくりとは？ ～研究成果と実践事例から考える管理職と企業内キャリア支援の役割～ パーソル総合研究所",
-      "source": "パーソル総合研究所",
-      "feed_name": "採用・インターン Google News",
-      "category": "jobs",
-      "importance": "med",
-      "published_at": "2026-10-01T00:16:30+00:00",
-      "fetched_at": "2027-01-01T09:01:23+00:00"
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "fetched_at": "2027-01-01T17:49:40+00:00"
     }
   ]
 }
